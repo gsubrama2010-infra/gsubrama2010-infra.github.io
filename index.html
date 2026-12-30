@@ -336,12 +336,31 @@
 
     /* Clients */
     .clients {
-      display: flex; align-items: center; gap: 14px 36px; flex-wrap: wrap;
-      padding-block: 24px; border-block: 1px solid var(--line);
+      display: flex; align-items: center; gap: 16px 28px; flex-wrap: wrap;
+      padding-block: 26px; border-block: 1px solid var(--line);
     }
-    .clients-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-    .clients-list { display: flex; flex-wrap: wrap; gap: 10px 32px; list-style: none; margin: 0; padding: 0; }
-    .clients-list li { font-family: var(--font-head); font-size: 20px; font-weight: 600; color: #aeb9ce; letter-spacing: -0.02em; }
+    .clients-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); flex-shrink: 0; }
+    .clients-list { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; list-style: none; margin: 0; padding: 0; }
+    .client-logo {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      height: 46px; padding: 7px 14px; border-radius: 11px;
+      background: rgba(248, 250, 252, 0.96);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 6px 18px -10px rgba(0, 0, 0, 0.75);
+      transition: transform 0.18s var(--ease), box-shadow 0.18s var(--ease);
+    }
+    .client-logo:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -10px rgba(227, 184, 96, 0.45);
+    }
+    .client-logo img { width: auto; height: 28px; max-width: 136px; object-fit: contain; display: block; }
+    .client-logo.logo-bmo img { height: 26px; }
+    .client-logo.logo-td img { height: 30px; }
+    .client-logo.logo-scotia img { height: 18px; max-width: 148px; }
+    .client-logo.logo-icbc img { height: 30px; }
+    .client-logo.logo-dell img { height: 32px; }
+    .client-logo.logo-ibm img { height: 24px; }
+    .client-logo.logo-toyota img { height: 31px; }
 
     /* Sections */
     .sec { padding-block: clamp(68px, 8vw, 108px) 0; }
@@ -837,7 +856,13 @@
     <section class="clients wrap" aria-labelledby="clients-label">
       <p class="clients-label" id="clients-label">Critical platforms delivered for</p>
       <ul class="clients-list">
-        <li>BMO</li><li>TD</li><li>Scotiabank</li><li>ICBC</li><li>Dell</li><li>IBM</li><li>Toyota Canada</li>
+        <li class="client-logo logo-bmo" title="BMO (Bank of Montreal)"><img src="assets/img/logos/bmo.svg" alt="BMO" loading="eager"></li>
+        <li class="client-logo logo-td" title="TD (Toronto-Dominion Bank)"><img src="assets/img/logos/td.svg" alt="TD" loading="eager"></li>
+        <li class="client-logo logo-scotia" title="Scotiabank"><img src="assets/img/logos/scotiabank.svg" alt="Scotiabank" loading="eager"></li>
+        <li class="client-logo logo-icbc" title="ICBC (Insurance Corporation of British Columbia)"><img src="assets/img/logos/icbc.svg" alt="ICBC" loading="eager"></li>
+        <li class="client-logo logo-dell" title="Dell"><img src="assets/img/logos/dell.svg" alt="Dell" loading="eager"></li>
+        <li class="client-logo logo-ibm" title="IBM"><img src="assets/img/logos/ibm.svg" alt="IBM" loading="eager"></li>
+        <li class="client-logo logo-toyota" title="Toyota Canada"><img src="assets/img/logos/toyota.svg" alt="Toyota Canada" loading="eager"></li>
       </ul>
     </section>
 
