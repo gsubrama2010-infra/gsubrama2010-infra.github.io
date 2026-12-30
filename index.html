@@ -46,6 +46,9 @@
     "knowsAbout": [
       "DevOps", "Terraform", "GitHub Actions", "Snowflake", "AWS",
       "Infrastructure as Code", "CI/CD", "Claude API", "Model Context Protocol (MCP)",
+      "Enterprise AI Implementation", "Retrieval-Augmented Generation (RAG)",
+      "AI Governance and Guardrails", "Amazon Bedrock", "Azure AI Foundry",
+      "Snowflake Cortex AI", "LangGraph", "LangSmith",
       "IBM InfoSphere MDM", "High Availability Architecture"
     ]
   }
@@ -534,6 +537,35 @@
     }
     .tags li.hot { color: var(--g1); background: rgba(201, 151, 58, 0.2); border-color: rgba(227, 184, 96, 0.4); }
 
+    /* AI Implementation Services */
+    .ai-svc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .ai-svc-card {
+      padding: 22px 24px; border-radius: var(--r-lg);
+      background: linear-gradient(165deg, rgba(17, 28, 49, 0.85), rgba(12, 21, 38, 0.96));
+      border: 1px solid var(--line);
+      display: flex; flex-direction: column; gap: 10px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .ai-svc-card:hover { border-color: rgba(227, 184, 96, 0.45); transform: translateY(-2px); }
+    .ai-svc-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .ai-svc-num { font-family: var(--font-mono); font-size: 12px; color: var(--accent); font-weight: 600; }
+    .ai-svc-pill {
+      font-family: var(--font-mono); font-size: 11px; color: var(--accent-2);
+      padding: 2px 8px; border-radius: 999px;
+      background: rgba(156, 192, 240, 0.09); border: 1px solid rgba(156, 192, 240, 0.25);
+    }
+    .ai-svc-card h3 { font-size: 18.5px; font-weight: 600; color: var(--text); }
+    .ai-svc-card p { font-size: 14.5px; color: var(--text-2); line-height: 1.62; flex: 1; }
+    .ai-tools-strip {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+      padding: 18px; border-radius: var(--r-lg);
+      background: rgba(12, 21, 38, 0.72); border: 1px solid var(--line-2);
+    }
+    .ai-tool-col h4 {
+      font-family: var(--font-mono); font-size: 11.5px; text-transform: uppercase;
+      letter-spacing: 0.07em; color: var(--accent); margin-bottom: 10px;
+    }
+
     /* Experience */
     .jobs { display: grid; gap: 14px; }
     .job {
@@ -689,6 +721,7 @@
       .gate-stage, .arch-detail, .life-top { grid-template-columns: 1fr; }
       .arch-nodes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .toolkit-layout, .life-grid { grid-template-columns: 1fr; }
+      .ai-tools-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .kit-photo, .life-family { max-width: 400px; }
       .cred-grid { grid-template-columns: 1fr 1fr; }
       .edu { grid-column: span 2; grid-row: auto; }
@@ -699,10 +732,12 @@
       .sector-grid { grid-template-columns: 1fr; }
       .sector-card.sector-wide { grid-column: auto; }
       .kit-groups, .early-grid { grid-template-columns: 1fr; }
+      .ai-svc-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
       .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .gate-grid, .arch-nodes, .cred-grid { grid-template-columns: 1fr; }
+      .ai-tools-strip { grid-template-columns: 1fr; }
       .edu { grid-column: auto; }
       .logo-name { display: none; }
     }
@@ -750,9 +785,9 @@
         <li><a href="#impact">Impact</a></li>
         <li><a href="#approach">Approach</a></li>
         <li><a href="#architectures">Architectures</a></li>
+        <li><a href="#ai-services">AI Services</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#toolkit">Toolkit</a></li>
-        <li><a href="#credentials">Credentials</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
 
@@ -773,6 +808,7 @@
     <a href="#impact">Impact</a>
     <a href="#approach">Approach</a>
     <a href="#architectures">Architectures</a>
+    <a href="#ai-services">AI Services</a>
     <a href="#experience">Experience</a>
     <a href="#toolkit">Toolkit</a>
     <a href="#credentials">Credentials</a>
@@ -1063,6 +1099,95 @@
             <p class="clients-label" style="margin-bottom:10px">Controls &amp; Stack</p>
             <ul class="tags" id="nodeTags"></ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI IMPLEMENTATION SERVICES & TOOLS -->
+    <section class="sec wrap" id="ai-services">
+      <div class="sec-head">
+        <div class="sec-head-copy">
+          <p class="kicker"><span class="prompt">$</span> ls ~/ai-services</p>
+          <h2 class="sec-title">Enterprise AI implementation, <span class="grad">built for production.</span></h2>
+          <p class="sec-sub">Moving teams past chatbot demos into secure, auditable AI systems — pairing 20 years of regulated enterprise infrastructure with hands-on Claude, MCP, RAG, and cloud AI delivery.</p>
+        </div>
+        <a href="#contact" class="btn btn-grad">Discuss an AI Build</a>
+      </div>
+
+      <div class="ai-svc-grid">
+        <article class="ai-svc-card">
+          <div class="ai-svc-head">
+            <span class="ai-svc-num">01</span>
+            <span class="ai-svc-pill">Protocol &amp; Security</span>
+          </div>
+          <h3>Secure MCP Servers &amp; Gateways</h3>
+          <p>Design and deploy Model Context Protocol (MCP) servers over stateless Streamable HTTP with OAuth 2.1 (RFC 9728), MFA step-up consent, least-privilege tool scoping, rate limits, and database-level write guards.</p>
+          <ul class="tags">
+            <li class="hot">MCP SDK</li><li>OAuth 2.1</li><li>Streamable HTTP</li><li>MFA Step-Up</li>
+          </ul>
+        </article>
+
+        <article class="ai-svc-card">
+          <div class="ai-svc-head">
+            <span class="ai-svc-num">02</span>
+            <span class="ai-svc-pill">Grounded Data</span>
+          </div>
+          <h3>Enterprise RAG &amp; Data-Cloud AI</h3>
+          <p>Ground LLM assistants directly in governed warehouses and operational databases — using Snowflake Cortex AI, Amazon Bedrock, row-level-secured Postgres, and hybrid vector search without leaking PII.</p>
+          <ul class="tags">
+            <li class="hot">Snowflake Cortex AI</li><li>Amazon Bedrock</li><li>RAG</li><li>Postgres RLS</li>
+          </ul>
+        </article>
+
+        <article class="ai-svc-card">
+          <div class="ai-svc-head">
+            <span class="ai-svc-num">03</span>
+            <span class="ai-svc-pill">Workflows &amp; DevOps</span>
+          </div>
+          <h3>Agentic Workflows &amp; AI-Assisted Delivery</h3>
+          <p>Ship multi-step Claude API workflows (streaming assistants, vision/PDF extraction into strict JSON schemas, LangGraph orchestration) and embed AI safely into Terraform &amp; GitHub Actions with human approval gates.</p>
+          <ul class="tags">
+            <li class="hot">Claude API</li><li>LangGraph</li><li>Structured JSON</li><li>Claude Code</li>
+          </ul>
+        </article>
+
+        <article class="ai-svc-card">
+          <div class="ai-svc-head">
+            <span class="ai-svc-num">04</span>
+            <span class="ai-svc-pill">Governance &amp; LLMOps</span>
+          </div>
+          <h3>AI Guardrails, Evals &amp; Spend Controls</h3>
+          <p>Protect public and internal AI endpoints with prompt-injection hygiene, output schema validation, end-to-end tracing and evaluation suites, daily spend budgets, and automatic circuit breakers.</p>
+          <ul class="tags">
+            <li class="hot">LangSmith</li><li>Guardrails</li><li>Spend Circuit Breakers</li><li>Audit Trails</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="ai-tools-strip" aria-label="Enterprise AI tools stack">
+        <div class="ai-tool-col">
+          <h4>Models &amp; Cloud AI</h4>
+          <ul class="tags">
+            <li class="hot">Anthropic Claude</li><li>Amazon Bedrock</li><li>Azure AI Foundry</li><li>Google Vertex AI</li>
+          </ul>
+        </div>
+        <div class="ai-tool-col">
+          <h4>Agents &amp; Protocols</h4>
+          <ul class="tags">
+            <li class="hot">MCP</li><li>LangGraph</li><li>Claude Code / VS Code</li><li>Cloudflare Workers</li>
+          </ul>
+        </div>
+        <div class="ai-tool-col">
+          <h4>Data &amp; Grounding</h4>
+          <ul class="tags">
+            <li class="hot">Snowflake Cortex AI</li><li>Supabase RLS</li><li>Pinecone / pgvector</li><li>Hybrid RAG</li>
+          </ul>
+        </div>
+        <div class="ai-tool-col">
+          <h4>Evals &amp; Guardrails</h4>
+          <ul class="tags">
+            <li class="hot">LangSmith</li><li>OAuth 2.1 / RFC 9728</li><li>Prompt Hygiene</li><li>FinOps Caps</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -1695,9 +1820,9 @@ PROD  verified          verified        verified       0
 
   /* Searchable Toolkit */
   const TOOLKIT = [
-    { cat: 'AI & Agents', hot: ['Claude API', 'MCP'], items: ['Claude API', 'MCP', 'OAuth 2.1', 'Snowflake Cortex AI', 'RAG', 'Prompt design', 'Structured outputs'] },
-    { cat: 'Cloud & Data', hot: ['Snowflake', 'AWS'], items: ['Snowflake', 'SPCS', 'Openflow', 'AWS', 'EC2 / S3 / RDS', 'Secrets Manager', 'dbt', 'Supabase'] },
-    { cat: 'IaC & CI/CD', hot: ['Terraform', 'GitHub Actions'], items: ['Terraform', 'GitHub Actions', 'Plan-gated deploys', 'Drift detection', 'Ansible', 'Puppet'] },
+    { cat: 'AI Models, Agents & LLMOps', hot: ['Claude API', 'MCP', 'Snowflake Cortex AI'], items: ['Claude API', 'Claude Code / VS Code', 'MCP (Model Context Protocol)', 'OAuth 2.1 / RFC 9728', 'Amazon Bedrock', 'Azure AI Foundry', 'Google Vertex AI', 'Snowflake Cortex AI', 'LangGraph', 'LangSmith', 'RAG & Hybrid Search', 'Structured JSON Outputs', 'AI Guardrails & Spend Caps'] },
+    { cat: 'Cloud & Data', hot: ['Snowflake', 'AWS'], items: ['Snowflake', 'SPCS', 'Openflow', 'AWS', 'EC2 / S3 / RDS', 'Secrets Manager', 'dbt', 'Supabase', 'Pinecone / pgvector'] },
+    { cat: 'IaC & CI/CD', hot: ['Terraform', 'GitHub Actions'], items: ['Terraform', 'GitHub Actions', 'Plan-gated deploys', 'Drift detection', 'Ansible', 'Puppet', 'Cloudflare Workers'] },
     { cat: 'Languages & Apps', hot: ['Python', 'TypeScript'], items: ['Python', 'TypeScript', 'Next.js 16', 'React 19', 'Shell', 'SQL', 'Java', 'Jython / Jacl'] },
     { cat: 'Enterprise Platforms', hot: ['IBM InfoSphere MDM'], items: ['IBM InfoSphere MDM', 'WebSphere', 'MQ', 'DataPower', 'DB2', 'Oracle', 'RHEL / AIX', 'Splunk', 'Dynatrace'] },
   ];
@@ -1855,6 +1980,7 @@ PROD  verified          verified        verified       0
     { label: 'Inspect Snowflake / AWS Architecture', hint: 'Diagram', run: () => { renderArch('snowflake'); document.getElementById('architectures').scrollIntoView(); } },
     { label: 'Inspect Private AI + MCP Architecture', hint: 'Diagram', run: () => { renderArch('ai'); document.getElementById('architectures').scrollIntoView(); } },
     { label: 'Inspect 5-Nines MDM Architecture', hint: 'Diagram', run: () => { renderArch('mdm'); document.getElementById('architectures').scrollIntoView(); } },
+    { label: 'Jump to AI Implementation Services & Tools', hint: 'AI', run: () => document.getElementById('ai-services').scrollIntoView() },
     { label: 'Jump to Experience & Deep-Dives', hint: 'Section', run: () => document.getElementById('experience').scrollIntoView() },
     { label: 'Filter Technical Toolkit', hint: 'Search', run: () => { document.getElementById('toolkit').scrollIntoView(); document.getElementById('skillSearch').focus(); } },
     { label: 'Inspect 1988 Mustang Terraform Plan', hint: 'Garage', run: () => { if (mustangPlan.hidden) toggleMustang.click(); document.getElementById('life').scrollIntoView(); } },
