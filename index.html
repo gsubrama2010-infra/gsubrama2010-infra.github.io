@@ -336,10 +336,10 @@
 
     /* Clients */
     .clients {
-      display: flex; align-items: center; gap: 16px 28px; flex-wrap: wrap;
-      padding-block: 26px; border-block: 1px solid var(--line);
+      display: flex; flex-direction: column; gap: 16px;
+      padding-block: 28px; border-block: 1px solid var(--line);
     }
-    .clients-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); flex-shrink: 0; }
+    .clients-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
     .clients-list { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; list-style: none; margin: 0; padding: 0; }
     .client-logo {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -353,7 +353,7 @@
       transform: translateY(-2px);
       box-shadow: 0 10px 24px -10px rgba(227, 184, 96, 0.45);
     }
-    .client-logo img { width: auto; height: 28px; max-width: 136px; object-fit: contain; display: block; }
+    .client-logo img { width: auto; height: 28px; max-width: 148px; object-fit: contain; display: block; }
     .client-logo.logo-bmo img { height: 26px; }
     .client-logo.logo-td img { height: 30px; }
     .client-logo.logo-scotia img { height: 18px; max-width: 148px; }
@@ -361,6 +361,14 @@
     .client-logo.logo-dell img { height: 32px; }
     .client-logo.logo-ibm img { height: 24px; }
     .client-logo.logo-toyota img { height: 31px; }
+    .client-logo.logo-momentum img { height: 26px; max-width: 156px; }
+    .client-logo.logo-moneymart img { height: 36px; }
+    .client-logo.logo-proquest img { height: 28px; }
+    .client-logo.logo-deluxe img { height: 21px; }
+    .client-logo.logo-cbsa img { height: 32px; }
+    .client-logo.logo-cbsa span { font-family: var(--font-head); font-size: 14px; font-weight: 700; color: #0b2447; letter-spacing: 0.02em; }
+    .client-logo.logo-nbad img { height: 30px; border-radius: 5px; }
+    .client-logo.logo-text { font-family: var(--font-head); font-size: 14px; font-weight: 700; color: #132238; letter-spacing: -0.01em; padding-inline: 16px; }
 
     /* Sections */
     .sec { padding-block: clamp(68px, 8vw, 108px) 0; }
@@ -856,6 +864,8 @@
     <section class="clients wrap" aria-labelledby="clients-label">
       <p class="clients-label" id="clients-label">Critical platforms delivered for</p>
       <ul class="clients-list">
+        <li class="client-logo logo-momentum" title="Momentum Financial Services Group"><img src="assets/img/logos/momentum.svg" alt="Momentum Financial Services Group" loading="eager"></li>
+        <li class="client-logo logo-moneymart" title="Money Mart"><img src="assets/img/logos/moneymart.svg" alt="Money Mart" loading="eager"></li>
         <li class="client-logo logo-bmo" title="BMO (Bank of Montreal)"><img src="assets/img/logos/bmo.svg" alt="BMO" loading="eager"></li>
         <li class="client-logo logo-td" title="TD (Toronto-Dominion Bank)"><img src="assets/img/logos/td.svg" alt="TD" loading="eager"></li>
         <li class="client-logo logo-scotia" title="Scotiabank"><img src="assets/img/logos/scotiabank.svg" alt="Scotiabank" loading="eager"></li>
@@ -863,6 +873,11 @@
         <li class="client-logo logo-dell" title="Dell"><img src="assets/img/logos/dell.svg" alt="Dell" loading="eager"></li>
         <li class="client-logo logo-ibm" title="IBM"><img src="assets/img/logos/ibm.svg" alt="IBM" loading="eager"></li>
         <li class="client-logo logo-toyota" title="Toyota Canada"><img src="assets/img/logos/toyota.svg" alt="Toyota Canada" loading="eager"></li>
+        <li class="client-logo logo-proquest" title="ProQuest"><img src="assets/img/logos/proquest.png" alt="ProQuest" loading="eager"></li>
+        <li class="client-logo logo-cbsa" title="CBSA (Canada Border Services Agency)"><img src="assets/img/logos/cbsa.svg" alt="Canada Border Services Agency"><span>CBSA</span></li>
+        <li class="client-logo logo-deluxe" title="Deluxe Corporation"><img src="assets/img/logos/deluxe.svg" alt="Deluxe" loading="eager"></li>
+        <li class="client-logo logo-nbad" title="National Bank of Abu Dhabi (NBAD)"><img src="assets/img/logos/nbad.jpg" alt="National Bank of Abu Dhabi" loading="eager"></li>
+        <li class="client-logo logo-text" title="Farmers Market"><span>Farmers Market</span></li>
       </ul>
     </section>
 
