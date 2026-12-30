@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ganesh Subramaniam | AI-native DevOps Lead</title>
   <meta name="description" content="Ganesh Subramaniam is a Senior DevOps Lead in Toronto who pairs 20 years of enterprise infrastructure with production AI on Claude and MCP, delivered as code with bank-grade governance.">
+  <link rel="canonical" href="https://gsubrama2010-infra.github.io/">
   <meta name="theme-color" content="#060b16">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ganesh Subramaniam | AI-native DevOps Lead">
@@ -13,51 +14,722 @@
   <meta property="og:image" content="https://gsubrama2010-infra.github.io/assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Ganesh Subramaniam, Senior DevOps Lead">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://gsubrama2010-infra.github.io/">
   <link rel="icon" href="favicon.ico?v=3" sizes="32x32">
   <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=3">
+
+  <!-- Structured Data (Person JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ganesh Subramaniam",
+    "jobTitle": "Senior DevOps Lead",
+    "description": "Senior DevOps Lead in Toronto pairing 20 years of five-nines enterprise infrastructure with Snowflake on AWS and production AI on Claude and MCP.",
+    "url": "https://gsubrama2010-infra.github.io/",
+    "image": "https://gsubrama2010-infra.github.io/assets/img/ganesh.jpg",
+    "email": "mailto:gsubrama94@outlook.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/ganesh-s-aa0b27b/"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Toronto",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Carleton University"
+    },
+    "knowsAbout": [
+      "DevOps", "Terraform", "GitHub Actions", "Snowflake", "AWS",
+      "Infrastructure as Code", "CI/CD", "Claude API", "Model Context Protocol (MCP)",
+      "IBM InfoSphere MDM", "High Availability Architecture"
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/ai.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #060b16;
+      --bg-2: #0a1220;
+      --card: #0c1526;
+      --card-2: #111c31;
+      --glass: rgba(255, 255, 255, 0.035);
+      --line: rgba(255, 255, 255, 0.085);
+      --line-2: rgba(255, 255, 255, 0.16);
+      --text: #f3f5f9;
+      --text-2: #c5cedd;
+      --muted: #94a0b8;
+      --accent: #e3b860;
+      --btn-1: #f0cf7a;
+      --btn-2: #c9973a;
+      --accent-2: #9cc0f0;
+      --green: #4ade80;
+      --amber: #fbbf24;
+      --g1: #f6e3b0;
+      --g2: #e3b860;
+      --g3: #9cc0f0;
+      --grad: linear-gradient(95deg, var(--g1) 0%, var(--g2) 38%, var(--g3) 100%);
+      --grad-btn: linear-gradient(95deg, var(--btn-1), var(--btn-2));
+      --on-accent: #0a1220;
+      --r-lg: 22px;
+      --r-md: 16px;
+      --r-sm: 10px;
+      --maxw: 1180px;
+      --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+      --font-head: "Space Grotesk", "DM Sans", system-ui, sans-serif;
+      --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+      color-scheme: dark;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; background: var(--bg); }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: var(--font-body); font-size: 16px; line-height: 1.6;
+      -webkit-font-smoothing: antialiased; overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--accent); }
+    h1, h2, h3, h4 { font-family: var(--font-head); margin: 0; }
+    p { margin: 0; }
+    svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+
+    .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: clamp(16px, 3vw, 28px); }
+    .grad { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+    /* Skip link */
+    .skip {
+      position: fixed; left: 16px; top: -60px; z-index: 200;
+      padding: 10px 16px; border-radius: 10px;
+      background: var(--text); color: var(--bg); font-weight: 700; text-decoration: none;
+    }
+    .skip:focus { top: 12px; }
+
+    /* Ambient navy/gold aurora + subtle grid */
+    .aurora {
+      position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none;
+      background:
+        radial-gradient(760px 480px at 72% -8%, rgba(201, 151, 58, 0.22), transparent 65%),
+        radial-gradient(640px 440px at 6% 4%, rgba(156, 192, 240, 0.14), transparent 62%),
+        radial-gradient(580px 420px at 80% 72%, rgba(59, 100, 170, 0.14), transparent 65%);
+    }
+    .aurora::after {
+      content: ""; position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.032) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.032) 1px, transparent 1px);
+      background-size: 64px 64px;
+      -webkit-mask-image: radial-gradient(ellipse 78% 58% at 50% 0%, #000 18%, transparent 78%);
+              mask-image: radial-gradient(ellipse 78% 58% at 50% 0%, #000 18%, transparent 78%);
+    }
+
+    main, footer { position: relative; z-index: 1; }
+
+    /* Live indicator */
+    .live { position: relative; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--green); margin-right: 8px; vertical-align: 1px; }
+    .live::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--green); opacity: 0; animation: ping 2.4s ease-out infinite; }
+    @keyframes ping { 0% { transform: scale(0.6); opacity: 0.7; } 100% { transform: scale(1.7); opacity: 0; } }
+
+    /* Header */
+    .hdr {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(6, 11, 22, 0.8);
+      -webkit-backdrop-filter: saturate(150%) blur(14px);
+              backdrop-filter: saturate(150%) blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .scroll-bar {
+      position: absolute; bottom: -1px; left: 0; height: 2px; width: 0%;
+      background: var(--grad); pointer-events: none;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
+    .logo { display: inline-flex; align-items: center; gap: 11px; color: var(--text); text-decoration: none; flex-shrink: 0; }
+    .logo-mark {
+      display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px;
+      background: var(--bg-2); border: 1px solid rgba(227, 184, 96, 0.45);
+      box-shadow: 0 6px 20px -6px rgba(201, 151, 58, 0.65);
+    }
+    .logo-mark svg { width: 100%; height: 100%; }
+    .logo-name { font-family: var(--font-head); font-weight: 600; font-size: 16px; letter-spacing: -0.015em; }
+
+    .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; margin: 0; padding: 0; }
+    .nav-links a {
+      display: block; padding: 8px 12px; border-radius: 999px;
+      color: var(--text-2); text-decoration: none; font-size: 14.5px; font-weight: 500;
+      white-space: nowrap; transition: color 0.15s, background 0.15s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); background: rgba(255, 255, 255, 0.07); }
+    .nav-links a.active { color: var(--accent); }
+
+    .nav-right { display: flex; align-items: center; gap: 8px; }
+    .cmd-trigger {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 13px; border-radius: 999px; cursor: pointer;
+      background: var(--glass); border: 1px solid var(--line-2); color: var(--text-2);
+      font: 500 13.5px/1 var(--font-body); transition: border-color 0.15s, color 0.15s;
+    }
+    .cmd-trigger:hover { border-color: rgba(227, 184, 96, 0.6); color: var(--text); }
+    .cmd-trigger kbd {
+      font-family: var(--font-mono); font-size: 11px; padding: 2px 6px; border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line); color: var(--accent);
+    }
+
+    .menu-btn {
+      display: none; width: 44px; height: 44px; place-items: center; border-radius: 12px; cursor: pointer;
+      color: var(--text); background: var(--glass); border: 1px solid var(--line-2);
+    }
+
+    .mobile-drawer {
+      position: fixed; top: 68px; left: 0; right: 0; z-index: 49;
+      background: rgba(8, 14, 28, 0.98); border-bottom: 1px solid var(--line-2);
+      padding: 14px 20px 20px; display: flex; flex-direction: column; gap: 4px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+    }
+    .mobile-drawer[hidden] { display: none; }
+    .mobile-drawer a {
+      padding: 12px 14px; border-radius: 10px; text-decoration: none;
+      color: var(--text-2); font-size: 15.5px; font-weight: 500;
+    }
+    .mobile-drawer a:hover { background: rgba(255, 255, 255, 0.06); color: var(--text); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      min-height: 46px; padding: 11px 20px; border-radius: 999px;
+      font: 700 14.5px/1.2 var(--font-body); text-decoration: none; cursor: pointer; border: 0;
+      transition: transform 0.18s var(--ease), box-shadow 0.18s var(--ease), border-color 0.18s, background 0.18s;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-light { background: var(--text); color: var(--on-accent); box-shadow: 0 8px 28px -8px rgba(227, 184, 96, 0.55); }
+    .btn-light:hover { background: #fff; transform: translateY(-2px); }
+    .btn-grad { background: var(--grad-btn); color: var(--on-accent); box-shadow: 0 10px 34px -10px rgba(201, 151, 58, 0.85); }
+    .btn-grad:hover { transform: translateY(-2px); }
+    .btn-glass { color: var(--text); background: var(--glass); border: 1px solid var(--line-2); }
+    .btn-glass:hover { border-color: rgba(227, 184, 96, 0.65); transform: translateY(-2px); }
+    .btn-icon { width: 46px; padding: 0; }
+
+    /* Hero */
+    .hero {
+      display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(32px, 4.5vw, 56px); align-items: start;
+      padding-block: clamp(44px, 6vw, 72px) 48px;
+    }
+    .who { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+    .who-img {
+      width: 60px; height: 60px; border-radius: 50%; object-fit: cover; object-position: center 20%;
+      padding: 2px; background: var(--grad); flex-shrink: 0;
+    }
+    .who-name { font-family: var(--font-head); font-weight: 600; font-size: 18px; }
+    .who-role { color: var(--text-2); font-size: 14.5px; margin-top: 2px; }
+
+    /* Role-Fit Lens */
+    .lens-box {
+      padding: 14px 16px; border-radius: var(--r-md);
+      background: rgba(12, 21, 38, 0.85); border: 1px solid var(--line-2);
+      margin-bottom: 22px;
+    }
+    .lens-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .lens-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+    .lens-hint { font-size: 12.5px; color: var(--muted); }
+    .lens-pills { display: flex; flex-wrap: wrap; gap: 7px; }
+    .lens-btn {
+      padding: 7px 13px; border-radius: 999px; cursor: pointer;
+      font: 600 13px/1.2 var(--font-body);
+      background: rgba(255, 255, 255, 0.04); color: var(--text-2);
+      border: 1px solid var(--line); transition: all 0.16s ease;
+    }
+    .lens-btn:hover { color: var(--text); border-color: rgba(227, 184, 96, 0.5); }
+    .lens-btn[aria-pressed="true"] {
+      background: var(--grad-btn); color: var(--on-accent); border-color: transparent;
+      box-shadow: 0 6px 18px -6px rgba(201, 151, 58, 0.85);
+    }
+
+    .hero-cmd { font-family: var(--font-mono); font-size: 13.5px; color: var(--accent-2); margin-bottom: 12px; }
+    .prompt { color: var(--muted); }
+    .hero-title { font-size: clamp(36px, 5vw, 62px); line-height: 1.03; letter-spacing: -0.038em; font-weight: 700; margin-bottom: 18px; text-wrap: balance; }
+    .hero-sub { color: var(--text-2); font-size: 17px; line-height: 1.65; max-width: 36em; margin-bottom: 24px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .creds { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+    .creds li {
+      display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px;
+      font-size: 13px; color: var(--text-2); background: var(--glass); border: 1px solid var(--line);
+    }
+    .creds .cred-hero { color: var(--text); border-color: rgba(227, 184, 96, 0.45); background: linear-gradient(95deg, rgba(201, 151, 58, 0.2), rgba(156, 192, 240, 0.08)); }
+    .creds .cred-hero svg { width: 15px; height: 15px; color: var(--accent); }
+
+    /* Profile Agent */
+    .agent {
+      position: relative; display: flex; flex-direction: column; min-width: 0;
+      padding: 20px; border-radius: var(--r-lg);
+      background: rgba(12, 21, 38, 0.86); border: 1px solid rgba(227, 184, 96, 0.28);
+      box-shadow: 0 36px 90px -28px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(227, 184, 96, 0.06);
+    }
+    .agent-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .agent-head-l { display: flex; align-items: center; gap: 11px; }
+    .agent-icon { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; color: var(--on-accent); background: var(--grad-btn); }
+    .agent-title { font-size: 16px; font-weight: 600; }
+    .agent-status { font-size: 12.5px; color: var(--muted); }
+    .agent-reset {
+      padding: 5px 10px; border-radius: 8px; border: 1px solid var(--line);
+      background: transparent; color: var(--muted); font-size: 12px; cursor: pointer;
+    }
+    .agent-reset:hover { color: var(--text); border-color: var(--line-2); }
+
+    .agent-thread {
+      display: flex; flex-direction: column; gap: 10px; padding: 16px 4px;
+      min-height: 250px; max-height: 360px; overflow-y: auto; scrollbar-width: thin;
+      scrollbar-color: rgba(227, 184, 96, 0.35) transparent;
+    }
+    .msg { max-width: 92%; font-size: 14.5px; line-height: 1.55; }
+    .msg.user {
+      align-self: flex-end; padding: 9px 15px; border-radius: 16px 16px 4px 16px;
+      color: var(--on-accent); background: var(--grad-btn); font-weight: 500;
+    }
+    .msg.bot {
+      align-self: flex-start; padding: 12px 15px; border-radius: 16px 16px 16px 4px;
+      color: var(--text-2); background: var(--card-2); border: 1px solid var(--line);
+    }
+    .msg.bot p { margin-bottom: 7px; }
+    .msg.bot p:last-child { margin-bottom: 0; }
+    .msg.bot ol, .msg.bot ul { margin: 0 0 7px; padding-left: 19px; display: grid; gap: 5px; }
+    .msg.bot ol:last-child, .msg.bot ul:last-child { margin-bottom: 0; }
+    .msg.bot strong { color: var(--text); }
+    .msg.bot a { color: var(--accent); font-weight: 500; }
+
+    .agent-asks { display: flex; flex-wrap: wrap; gap: 7px; padding-top: 14px; border-top: 1px solid var(--line); }
+    .ask {
+      padding: 8px 13px; border-radius: 999px; cursor: pointer;
+      font: 500 13px/1.2 var(--font-body); color: var(--text-2);
+      background: var(--glass); border: 1px solid var(--line-2); transition: all 0.15s;
+    }
+    .ask:hover { color: var(--text); border-color: rgba(227, 184, 96, 0.6); }
+    .ask[aria-pressed="true"] { color: var(--text); border-color: var(--accent); background: rgba(201, 151, 58, 0.2); }
+
+    .agent-form { display: flex; gap: 8px; margin-top: 12px; }
+    .agent-form input {
+      flex: 1; min-width: 0; min-height: 44px; padding: 10px 15px; border-radius: 999px;
+      font: 400 14.5px/1.3 var(--font-body); color: var(--text);
+      background: rgba(255, 255, 255, 0.045); border: 1px solid var(--line-2);
+    }
+    .agent-form input::placeholder { color: var(--muted); }
+    .agent-form input:focus { outline: none; border-color: var(--accent); }
+    .agent-send {
+      width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer;
+      display: grid; place-items: center; color: var(--on-accent); background: var(--grad-btn);
+      flex-shrink: 0;
+    }
+    .agent-note { margin-top: 10px; font-size: 12px; color: var(--muted); }
+
+    /* Clients */
+    .clients {
+      display: flex; align-items: center; gap: 14px 36px; flex-wrap: wrap;
+      padding-block: 24px; border-block: 1px solid var(--line);
+    }
+    .clients-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .clients-list { display: flex; flex-wrap: wrap; gap: 10px 32px; list-style: none; margin: 0; padding: 0; }
+    .clients-list li { font-family: var(--font-head); font-size: 20px; font-weight: 600; color: #aeb9ce; letter-spacing: -0.02em; }
+
+    /* Sections */
+    .sec { padding-block: clamp(68px, 8vw, 108px) 0; }
+    .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 32px; }
+    .sec-head-copy { max-width: 720px; }
+    .kicker { font-family: var(--font-mono); font-size: 13.5px; color: var(--accent-2); margin-bottom: 10px; }
+    .sec-title { font-size: clamp(28px, 3.8vw, 46px); line-height: 1.07; letter-spacing: -0.032em; font-weight: 700; }
+    .sec-sub { margin-top: 12px; color: var(--text-2); font-size: 16.5px; max-width: 40em; }
+
+    /* Stats */
+    .stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+    .stat {
+      padding: 20px 18px; border-radius: var(--r-md);
+      background: var(--card); border: 1px solid var(--line);
+      transition: border-color 0.2s, opacity 0.2s, transform 0.2s;
+    }
+    .stat dd { margin: 0; font-family: var(--font-head); font-size: clamp(30px, 3.4vw, 42px); font-weight: 700; line-height: 1.05; letter-spacing: -0.035em; font-variant-numeric: tabular-nums; }
+    .stat .num { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .stat .suf { color: var(--accent); }
+    .stat dt { margin-top: 8px; font-size: 13px; color: var(--text-2); line-height: 1.4; }
+    .lens-match { border-color: var(--accent) !important; box-shadow: 0 0 0 1px rgba(227, 184, 96, 0.35), 0 14px 36px -18px rgba(201, 151, 58, 0.6); }
+    .lens-dim { opacity: 0.42; }
+
+    /* Interactive Governance Pipeline Simulator */
+    .panel {
+      padding: clamp(18px, 3vw, 28px); border-radius: var(--r-lg);
+      background: var(--card); border: 1px solid var(--line-2);
+    }
+    .gate-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+    .gate-btn {
+      text-align: left; padding: 14px; border-radius: var(--r-md); cursor: pointer;
+      background: var(--card-2); border: 1px solid var(--line); color: var(--text);
+      transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s;
+    }
+    .gate-btn:hover { border-color: rgba(227, 184, 96, 0.45); transform: translateY(-2px); }
+    .gate-btn[aria-selected="true"] {
+      border-color: var(--accent);
+      background: linear-gradient(160deg, rgba(201, 151, 58, 0.16), rgba(17, 28, 49, 0.96));
+      box-shadow: 0 12px 28px -16px rgba(201, 151, 58, 0.75);
+    }
+    .gate-top { display: flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 11.5px; margin-bottom: 8px; }
+    .gate-num { color: var(--accent); font-weight: 600; }
+    .gate-tag { padding: 2px 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.05); color: var(--muted); }
+    .gate-btn h3 { font-size: 15px; font-weight: 600; margin-bottom: 3px; }
+    .gate-btn p { font-size: 12.5px; color: var(--muted); }
+
+    .gate-stage { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 18px; align-items: stretch; }
+    .gate-info {
+      padding: 20px; border-radius: var(--r-md);
+      background: var(--bg-2); border: 1px solid var(--line);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    }
+    .gate-kicker { font-family: var(--font-mono); font-size: 12px; color: var(--accent); margin-bottom: 6px; }
+    .gate-info h3 { font-size: 20px; margin-bottom: 8px; }
+    .gate-info p { color: var(--text-2); font-size: 14.5px; line-height: 1.6; }
+    .gate-checks { display: flex; flex-wrap: wrap; gap: 7px; }
+    .gate-check {
+      font-family: var(--font-mono); font-size: 12px; padding: 4px 10px; border-radius: 999px;
+      background: rgba(74, 222, 128, 0.09); border: 1px solid rgba(74, 222, 128, 0.3); color: #bbf7d0;
+    }
+
+    .terminal {
+      margin: 0; border-radius: var(--r-md); overflow: hidden;
+      background: linear-gradient(180deg, #0f1a2e, #08101e);
+      border: 1px solid var(--line-2);
+    }
+    .terminal-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 10px 14px; border-bottom: 1px solid var(--line); background: rgba(255, 255, 255, 0.02);
+      font-family: var(--font-mono); font-size: 12px; color: var(--muted);
+    }
+    .t-dots { display: inline-flex; gap: 7px; align-items: center; }
+    .t-dots i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+    .t-dots i:nth-child(1) { background: #f2665c; }
+    .t-dots i:nth-child(2) { background: #f0b84a; }
+    .t-dots i:nth-child(3) { background: #3ec46d; }
+    .terminal pre {
+      margin: 0; padding: 16px 18px; overflow-x: auto;
+      font-family: var(--font-mono); font-size: 12.5px; line-height: 1.68; color: var(--text-2);
+    }
+    .t-ok { color: var(--green); }
+    .t-key { color: var(--g1); }
+    .t-str { color: #fcd34d; }
+    .t-num { color: #f9a8d4; }
+    .t-ref { color: #7dd3fc; }
+    .t-com { color: var(--muted); }
+
+    /* Interactive Architecture Inspector */
+    .tab-bar {
+      display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px;
+      border-radius: 999px; background: var(--card); border: 1px solid var(--line-2);
+    }
+    .tab-btn {
+      padding: 8px 15px; border-radius: 999px; border: 0; cursor: pointer;
+      background: transparent; color: var(--text-2); font: 600 13.5px/1 var(--font-body);
+      transition: all 0.16s;
+    }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn[aria-selected="true"] { background: var(--grad-btn); color: var(--on-accent); }
+
+    .arch-meta-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      margin-bottom: 16px; font-size: 13px;
+    }
+    .arch-nodes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .arch-node {
+      text-align: left; padding: 16px; border-radius: var(--r-md); cursor: pointer;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01)), var(--card-2);
+      border: 1px solid var(--line-2); color: var(--text);
+      transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s, opacity 0.18s;
+    }
+    .arch-node:hover { transform: translateY(-2px); border-color: rgba(227, 184, 96, 0.55); }
+    .arch-node.is-active {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(227, 184, 96, 0.25), 0 14px 32px -16px rgba(201, 151, 58, 0.7);
+    }
+    .arch-node.is-linked { border-color: rgba(156, 192, 240, 0.55); }
+    .arch-node.is-dim { opacity: 0.45; }
+    .node-k { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); margin-bottom: 6px; }
+    .arch-node h3 { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+    .arch-node p { font-size: 13px; color: var(--muted); }
+
+    .arch-detail {
+      padding: 20px 22px; border-radius: var(--r-md);
+      background: var(--bg-2); border: 1px solid rgba(227, 184, 96, 0.22);
+      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr); gap: 20px; align-items: center;
+    }
+    .arch-detail h3 { font-size: 19px; margin: 6px 0 8px; }
+    .arch-detail p { color: var(--text-2); font-size: 14.5px; line-height: 1.65; }
+
+    /* Tags / Chips */
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; margin: 0; padding: 0; }
+    .tags li {
+      padding: 4px 10px; border-radius: 999px;
+      font-family: var(--font-mono); font-size: 12px;
+      color: var(--text-2); background: rgba(255, 255, 255, 0.045); border: 1px solid var(--line);
+    }
+    .tags li.hot { color: var(--g1); background: rgba(201, 151, 58, 0.2); border-color: rgba(227, 184, 96, 0.4); }
+
+    /* Experience */
+    .jobs { display: grid; gap: 14px; }
+    .job {
+      padding: clamp(20px, 3vw, 28px); border-radius: var(--r-lg);
+      background: var(--card); border: 1px solid var(--line);
+      transition: border-color 0.2s, opacity 0.2s;
+    }
+    .job.now {
+      border-color: rgba(227, 184, 96, 0.38);
+      background: radial-gradient(560px 220px at 100% 0%, rgba(201, 151, 58, 0.14), transparent 70%), var(--card);
+    }
+    .job-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+    .job h3 { font-size: 21px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      padding: 3px 9px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px;
+      text-transform: uppercase; letter-spacing: 0.06em;
+      color: #bbf7d0; background: rgba(74, 222, 128, 0.12); border: 1px solid rgba(74, 222, 128, 0.35);
+    }
+    .job-org { color: var(--accent); font-weight: 500; font-size: 15px; margin-top: 3px; }
+    .job-date {
+      font-family: var(--font-mono); font-size: 12.5px; color: var(--text-2);
+      padding: 5px 11px; border-radius: 999px; background: var(--bg-2); border: 1px solid var(--line);
+    }
+    .job-impact { color: var(--text); font-size: 16px; margin-bottom: 14px; }
+    .job-foot { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .expand-btn {
+      padding: 7px 13px; border-radius: 999px; cursor: pointer;
+      background: rgba(227, 184, 96, 0.1); border: 1px solid rgba(227, 184, 96, 0.35);
+      color: var(--g1); font: 600 13px/1 var(--font-body); transition: background 0.15s;
+    }
+    .expand-btn:hover { background: rgba(227, 184, 96, 0.2); }
+    .job-deep {
+      margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line);
+      color: var(--text-2); font-size: 14.5px;
+    }
+    .job-deep[hidden] { display: none; }
+    .ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+    .ticks li { position: relative; padding-left: 22px; }
+    .ticks li::before { content: "›"; position: absolute; left: 4px; color: var(--accent); font-weight: 700; }
+    .early-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .early-item { padding: 12px 14px; border-radius: var(--r-sm); background: var(--bg-2); border: 1px solid var(--line); font-size: 13.5px; }
+    .early-item strong { color: var(--text); display: block; margin-bottom: 3px; }
+
+    /* Toolkit */
+    .toolkit-layout { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 20px; align-items: start; }
+    .kit-photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; background: var(--card); border: 1px solid var(--line); }
+    .kit-photo img { width: 100%; height: auto; object-fit: contain; }
+    .kit-photo figcaption { padding: 14px 16px; font-size: 13.5px; color: var(--text-2); }
+    .cap-cmd { display: block; font-family: var(--font-mono); font-size: 12px; color: var(--accent-2); margin-bottom: 4px; }
+    .skill-search {
+      width: min(320px, 100%); padding: 10px 14px; border-radius: 999px;
+      background: var(--card); border: 1px solid var(--line-2); color: var(--text);
+      font: 400 14px/1 var(--font-body);
+    }
+    .skill-search::placeholder { color: var(--muted); }
+    .skill-search:focus { outline: none; border-color: var(--accent); }
+    .kit-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .kit-group { padding: 18px; border-radius: var(--r-md); background: var(--card); border: 1px solid var(--line); }
+    .kit-group h3 { font-size: 14px; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 12px; }
+
+    /* Credentials */
+    .cred-grid { display: grid; grid-template-columns: 1.45fr 1fr 1fr; gap: 14px; }
+    .edu {
+      grid-row: span 2; padding: 28px; border-radius: var(--r-lg);
+      border: 1px solid rgba(227, 184, 96, 0.42);
+      background: radial-gradient(480px 260px at 0% 0%, rgba(201, 151, 58, 0.25), transparent 70%), var(--card);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+    }
+    .edu h3 { font-size: clamp(22px, 2.5vw, 30px); line-height: 1.15; }
+    .cert { padding: 22px; border-radius: var(--r-md); background: var(--card); border: 1px solid var(--line); }
+    .cert-by { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+    .cert h3 { font-size: 17px; font-weight: 600; }
+
+    /* Life & Inline Mustang Plan */
+    .life-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 28px; align-items: center; margin-bottom: 24px; }
+    .life-grid { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 16px; align-items: start; }
+    .life-card { margin: 0; border-radius: var(--r-lg); overflow: hidden; background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; }
+    .life-card img { width: 100%; height: auto; display: block; }
+    .life-family img { width: 100%; height: auto; }
+    .life-car img { width: 100%; height: auto; }
+    .life-card figcaption { padding: 14px 18px; font-size: 14px; color: var(--text-2); }
+    .life-car-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+    .mustang-plan {
+      margin-top: 14px; border-radius: var(--r-md); overflow-x: auto;
+      background: var(--bg-2); border: 1px solid var(--line-2);
+    }
+    .mustang-plan[hidden] { display: none; }
+    .plan-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    .plan-tbl th, .plan-tbl td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .plan-tbl thead th { font-family: var(--font-mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); background: rgba(255, 255, 255, 0.02); }
+    .plan-tbl tbody th { color: var(--text); font-weight: 600; white-space: nowrap; }
+    .plan-tbl td.cur { color: var(--muted); }
+    .plan-tbl td.new { color: var(--text); }
+    .plan-tbl td.new::before { content: "~ "; font-family: var(--font-mono); color: var(--amber); font-weight: 600; }
+    .plan-sum { padding: 12px 14px; font-family: var(--font-mono); font-size: 12.5px; color: var(--text-2); }
+
+    /* CTA */
+    .cta {
+      text-align: center; padding: clamp(44px, 6vw, 68px) 24px;
+      border-radius: 28px; border: 1px solid rgba(227, 184, 96, 0.35);
+      background: radial-gradient(640px 280px at 50% 0%, rgba(201, 151, 58, 0.3), transparent 70%), var(--card);
+    }
+    .cta-img { width: 96px; height: 96px; border-radius: 50%; margin: 0 auto 18px; object-fit: cover; object-position: center 20%; padding: 3px; background: var(--grad); }
+    .cta-text { max-width: 34em; margin: 14px auto 26px; color: var(--text-2); font-size: 17px; }
+    .cta-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
+    /* Footer */
+    .ftr { margin-top: 84px; border-top: 1px solid var(--line); }
+    .ftr-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px 24px; padding-block: 24px; font-size: 14px; color: var(--muted); }
+    .ftr-inner a { color: var(--text-2); }
+    .ftr-inner a:hover { color: var(--accent); }
+
+    /* Command Palette Modal */
+    .cmd-backdrop {
+      position: fixed; inset: 0; z-index: 150;
+      background: rgba(3, 6, 14, 0.72); backdrop-filter: blur(8px);
+      display: grid; place-items: start center; padding: clamp(48px, 12vh, 110px) 16px 24px;
+    }
+    .cmd-backdrop[hidden] { display: none; }
+    .cmd-dialog {
+      width: min(560px, 100%); border-radius: 18px; overflow: hidden;
+      background: var(--card); border: 1px solid rgba(227, 184, 96, 0.38);
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.85);
+    }
+    .cmd-input-row { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+    .cmd-input-row input {
+      flex: 1; background: transparent; border: 0; outline: 0; color: var(--text);
+      font: 400 15px/1.3 var(--font-body);
+    }
+    .cmd-list { list-style: none; margin: 0; padding: 8px; max-height: 320px; overflow-y: auto; display: grid; gap: 3px; }
+    .cmd-item {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px 12px; border-radius: 10px; border: 0; background: transparent;
+      color: var(--text); font: 500 14px/1.3 var(--font-body); text-align: left; cursor: pointer;
+    }
+    .cmd-item:hover { background: rgba(227, 184, 96, 0.14); }
+    .cmd-hint { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); }
+
+    /* Toast */
+    .toast {
+      position: fixed; right: 20px; bottom: 20px; z-index: 160;
+      padding: 10px 16px; border-radius: 12px;
+      background: var(--card-2); border: 1px solid var(--accent); color: var(--text);
+      font-size: 13.5px; font-weight: 500; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+    }
+    .toast[hidden] { display: none; }
+
+    /* Responsive */
+    @media (max-width: 1040px) {
+      .hero { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .gate-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .gate-stage, .arch-detail, .life-top { grid-template-columns: 1fr; }
+      .arch-nodes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .toolkit-layout, .life-grid { grid-template-columns: 1fr; }
+      .kit-photo, .life-family { max-width: 400px; }
+      .cred-grid { grid-template-columns: 1fr 1fr; }
+      .edu { grid-column: span 2; grid-row: auto; }
+    }
+    @media (max-width: 840px) {
+      .nav-links { display: none; }
+      .menu-btn { display: grid; }
+      .kit-groups, .early-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .gate-grid, .arch-nodes, .cred-grid { grid-template-columns: 1fr; }
+      .edu { grid-column: auto; }
+      .logo-name { display: none; }
+    }
+
+    /* Clean Print Stylesheet (Ctrl+P) */
+    @media print {
+      * { background: #fff !important; color: #111 !important; box-shadow: none !important; text-shadow: none !important; }
+      .aurora, .hdr, .mobile-drawer, .agent, .lens-box, .cmd-backdrop, .toast, .expand-btn, .tab-bar, .skill-search, #runSimBtn { display: none !important; }
+      .job-deep, .mustang-plan { display: block !important; }
+      .grad, .stat .num { color: #111 !important; -webkit-text-fill-color: #111 !important; }
+      .sec { padding-block: 24px 0 !important; }
+      .job, .panel, .cert, .edu { border: 1px solid #ccc !important; break-inside: avoid; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="aurora" aria-hidden="true"></div>
 
   <!-- HEADER -->
   <header class="hdr">
     <nav class="nav wrap" aria-label="Primary">
       <a class="logo" href="#top" aria-label="Ganesh Subramaniam, back to top">
-        <span class="logo-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="logo-g" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color: var(--g1)"/><stop offset="0.45" style="stop-color: var(--g2)"/><stop offset="1" style="stop-color: var(--g3)"/></linearGradient></defs><g fill="none" stroke="url(#logo-g)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 19l13 13-13 13"/><path d="M35 45h13"/></g></svg></span>
+        <span class="logo-mark">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <defs>
+              <linearGradient id="logo-g" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#f6e3b0"/><stop offset="0.45" stop-color="#e3b860"/><stop offset="1" stop-color="#9cc0f0"/>
+              </linearGradient>
+            </defs>
+            <g fill="none" stroke="url(#logo-g)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 19l13 13-13 13"/><path d="M35 45h13"/>
+            </g>
+          </svg>
+        </span>
         <span class="logo-name">Ganesh Subramaniam</span>
       </a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
-        <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-      </button>
-      <ul class="nav-links" id="site-menu">
-        <li><a href="#about">About</a></li>
+
+      <ul class="nav-links">
         <li><a href="#impact">Impact</a></li>
         <li><a href="#approach">Approach</a></li>
-        <li><a href="#ai">AI work</a></li>
+        <li><a href="#architectures">Architectures</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#toolkit">Toolkit</a></li>
         <li><a href="#credentials">Credentials</a></li>
-        <li><a class="nav-cta" href="#contact">Contact</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
+
+      <div class="nav-right">
+        <button class="cmd-trigger" id="openCmdBtn" type="button" aria-label="Open command palette">
+          <span>Jump</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </nav>
+    <div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
   </header>
+
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" hidden>
+    <a href="#impact">Impact</a>
+    <a href="#approach">Approach</a>
+    <a href="#architectures">Architectures</a>
+    <a href="#experience">Experience</a>
+    <a href="#toolkit">Toolkit</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#life">Human in the Loop</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
   <main id="main">
     <!-- HERO -->
     <section class="hero wrap" id="top">
-      <div class="hero-copy">
-        <p class="hero-cmd rv"><span class="prompt">$</span> whoami</p>
-        <div class="who rv">
+      <div>
+        <div class="who">
           <img class="who-img" src="assets/img/ganesh.jpg" width="640" height="800" alt="Portrait of Ganesh Subramaniam" fetchpriority="high">
           <div>
             <p class="who-name">Ganesh Subramaniam</p>
@@ -65,28 +737,45 @@
           </div>
         </div>
 
-        <h1 class="hero-title rv" style="--d:1">AI-native DevOps with <span class="grad"><span class="nowrap">bank-grade</span> governance.</span></h1>
+        <!-- 30-Second Role-Fit Lens -->
+        <div class="lens-box">
+          <div class="lens-head">
+            <span class="lens-label">30-Second Role-Fit Lens</span>
+            <span class="lens-hint">Tailors highlights across this page</span>
+          </div>
+          <div class="lens-pills" role="group" aria-label="Filter highlights by focus area">
+            <button type="button" class="lens-btn" data-lens="all" aria-pressed="true">All Highlights</button>
+            <button type="button" class="lens-btn" data-lens="devops" aria-pressed="false">DevOps &amp; IaC</button>
+            <button type="button" class="lens-btn" data-lens="snowflake" aria-pressed="false">Snowflake &amp; AWS</button>
+            <button type="button" class="lens-btn" data-lens="ai" aria-pressed="false">Production AI &amp; MCP</button>
+          </div>
+        </div>
 
-        <p class="hero-sub rv" style="--d:2">I've spent 20 years running critical platforms for BMO, TD, Scotiabank, ICBC and Dell. Today I deliver Snowflake data platforms on AWS entirely as code, and build production AI on Claude and MCP.</p>
+        <p class="hero-cmd"><span class="prompt">$</span> whoami --focus=<span id="lensFlag">all</span></p>
+        <h1 class="hero-title" id="heroTitle">AI-native DevOps with <span class="grad">bank-grade governance.</span></h1>
+        <p class="hero-sub" id="heroSub">I've spent 20 years running critical platforms for BMO, TD, Scotiabank, ICBC and Dell. Today I deliver Snowflake data platforms on AWS entirely as code, and build production AI on Claude and MCP.</p>
 
-        <div class="hero-cta rv" style="--d:3">
-          <a class="btn btn-light" href="mailto:gsubrama94@outlook.com">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-            Email me
-          </a>
+        <div class="hero-cta">
+          <button type="button" class="btn btn-light" id="copyEmailHero">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyEmailHeroText">Copy Email</span>
+          </button>
           <a class="btn btn-glass" href="assets/Ganesh-Subramaniam-Resume.pdf" download>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
-            <span>Resume<span class="hide-sm"> (PDF)</span></span>
+            Resume (PDF)
           </a>
-          <a class="btn btn-glass btn-icon" href="https://www.linkedin.com/in/ganesh-s-aa0b27b/" target="_blank" rel="noopener" aria-label="LinkedIn profile (opens in a new tab)">
+          <a class="btn btn-glass btn-icon" href="mailto:gsubrama94@outlook.com" aria-label="Email gsubrama94@outlook.com" title="Open mail app">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </a>
+          <a class="btn btn-glass btn-icon" href="https://www.linkedin.com/in/ganesh-s-aa0b27b/" target="_blank" rel="noopener" aria-label="LinkedIn profile" title="LinkedIn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
           </a>
-          <a class="btn btn-glass btn-icon" href="https://wa.me/16472733595?text=Hi%20Ganesh%2C%20I%20found%20your%20website%20and%20would%20like%20to%20connect." target="_blank" rel="noopener" aria-label="WhatsApp +1 (647) 273-3595 (opens WhatsApp)" title="WhatsApp +1 (647) 273-3595">
+          <a class="btn btn-glass btn-icon" href="https://wa.me/16472733595?text=Hi%20Ganesh%2C%20I%20found%20your%20website%20and%20would%20like%20to%20connect." target="_blank" rel="noopener" aria-label="WhatsApp +1 (647) 273-3595" title="WhatsApp">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
           </a>
         </div>
 
-        <ul class="creds rv" style="--d:4" aria-label="Education and certifications">
+        <ul class="creds" aria-label="Education and certifications">
           <li class="cred-hero">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
             <span><strong>B.Eng, Carleton University</strong> · Canada</span>
@@ -97,599 +786,411 @@
         </ul>
       </div>
 
-      <!-- Profile guide. The buttons show pre-written answers. When data-api
-           holds the chat Worker URL (see chat-worker/README.md), visitors can
-           also type questions, answered by Claude from the resume. Empty =
-           pre-written answers only, no model calls. -->
-      <aside class="agent rv" style="--d:2" id="agent" aria-labelledby="agent-title" data-api="https://ganesh-chat.gsubrama-2010.workers.dev">
+      <!-- Profile Guide (live Cloudflare Worker on github.io + smart local preview fallback) -->
+      <aside class="agent" id="agent" aria-labelledby="agent-title" data-api="https://ganesh-chat.gsubrama-2010.workers.dev">
         <div class="agent-head">
-          <span class="agent-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
-          </span>
-          <div>
-            <h2 class="agent-title" id="agent-title">Ask about Ganesh</h2>
-            <p class="agent-status">Profile guide · answers from my resume</p>
+          <div class="agent-head-l">
+            <span class="agent-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>
+            </span>
+            <div>
+              <h2 class="agent-title" id="agent-title">Ask about Ganesh</h2>
+              <p class="agent-status">AI guide · answers from my resume</p>
+            </div>
           </div>
+          <button type="button" class="agent-reset" id="agentReset">Reset</button>
         </div>
 
-        <div class="agent-thread" id="agent-thread">
+        <div class="agent-thread" id="agentThread" role="log" aria-live="polite">
           <div class="msg user">Why should we hire Ganesh?</div>
           <div class="msg bot">
             <p>Three reasons:</p>
             <ol>
               <li><strong>Proven at scale.</strong> 20 years on critical platforms for BMO, TD, Scotiabank, ICBC and Dell, up to five-nines SLAs.</li>
               <li><strong>Everything as code.</strong> Terraform, GitHub Actions and Ansible, with plan-gated deployments, audit trails and rollback runbooks.</li>
-              <li><strong>AI-native.</strong> He ships production features on Claude and MCP, and uses AI daily to move faster without skipping review.</li>
+              <li><strong>AI-native.</strong> Ships production features on Claude and MCP, using AI daily to move faster without skipping review.</li>
             </ol>
           </div>
         </div>
 
-        <div class="agent-asks" role="group" aria-label="Questions you can ask">
+        <div class="agent-asks" role="group" aria-label="Suggested questions">
           <button class="ask" type="button" data-q="hire" aria-pressed="true">Why hire Ganesh?</button>
-          <button class="ask" type="button" data-q="ai" aria-pressed="false">What AI has he shipped?</button>
-          <button class="ask" type="button" data-q="now" aria-pressed="false">What's he doing now?</button>
-          <button class="ask" type="button" data-q="big" aria-pressed="false">Biggest project?</button>
-          <button class="ask" type="button" data-q="edu" aria-pressed="false">Education &amp; certs?</button>
-          <button class="ask" type="button" data-q="reach" aria-pressed="false">How do I reach him?</button>
+          <button class="ask" type="button" data-q="ai" aria-pressed="false">AI &amp; MCP work</button>
+          <button class="ask" type="button" data-q="now" aria-pressed="false">Current Snowflake role</button>
+          <button class="ask" type="button" data-q="big" aria-pressed="false">Dell 2B-record MDM</button>
+          <button class="ask" type="button" data-q="edu" aria-pressed="false">Education &amp; certs</button>
+          <button class="ask" type="button" data-q="reach" aria-pressed="false">How to reach him</button>
         </div>
-        <form class="agent-form" id="agent-form" hidden>
-          <label class="sr-only" for="agent-input">Ask your own question about Ganesh</label>
-          <input id="agent-input" name="q" type="text" maxlength="500" autocomplete="off" enterkeyhint="send" placeholder="Ask anything about Ganesh…" required>
+
+        <form class="agent-form" id="agentForm">
+          <label class="sr-only" for="agentInput">Ask your own question about Ganesh</label>
+          <input id="agentInput" type="text" maxlength="500" autocomplete="off" placeholder="Ask anything (e.g., drift detection, MCP, BMO)…" required>
           <button class="agent-send" type="submit" aria-label="Send question">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
           </button>
         </form>
-        <p class="agent-note" id="agent-note">Pre-written answers. No AI model or tracking runs on this page.</p>
+        <p class="agent-note" id="agentNote">Buttons show instant answers. Typed questions are answered by Claude (Anthropic) from my resume; nothing is stored on this site.</p>
       </aside>
-
-      <template id="a-hire">
-        <p>Three reasons:</p>
-        <ol>
-          <li><strong>Proven at scale.</strong> 20 years on critical platforms for BMO, TD, Scotiabank, ICBC and Dell, up to five-nines SLAs.</li>
-          <li><strong>Everything as code.</strong> Terraform, GitHub Actions and Ansible, with plan-gated deployments, audit trails and rollback runbooks.</li>
-          <li><strong>AI-native.</strong> He ships production features on Claude and MCP, and uses AI daily to move faster without skipping review.</li>
-        </ol>
-      </template>
-      <template id="a-ai">
-        <p>He designs, builds and runs a private, pre-launch AI platform end to end:</p>
-        <ul>
-          <li><strong>5 features on the Claude API</strong>, including a streaming assistant and vision and PDF extraction into strict JSON schemas.</li>
-          <li><strong>An MCP server with 11 read-only tools</strong>, secured with OAuth 2.1 and MFA step-up consent.</li>
-          <li><strong>Guardrails:</strong> prompt-injection hygiene, daily spend budgets and circuit breakers.</li>
-        </ul>
-        <p><a href="#ai">See the AI work</a></p>
-      </template>
-      <template id="a-now">
-        <p>He's a <strong>Senior DevOps Lead</strong> with Brainridge Consulting, building Momentum Financial's new enterprise Snowflake platform on AWS: Terraform across DEV, QA and PROD, plan-gated GitHub Actions, RBAC at scale, PII governance and a live drift-detection dashboard.</p>
-        <p><a href="#experience">See experience</a></p>
-      </template>
-      <template id="a-big">
-        <p><strong>Dell's global MDM.</strong> He owned the infrastructure for a <strong>2-billion-record</strong> migration to a five-nines SLA, regarded as the world's largest MDM implementation at the time.</p>
-      </template>
-      <template id="a-edu">
-        <p><strong>B.Eng, Computer Systems Design Engineering</strong> from Carleton University in Ottawa, Canada.</p>
-        <p>Certified Azure Solutions Architect Expert and AWS Certified Cloud Practitioner (2022), and named an IBM Champion (2022).</p>
-        <p><a href="#credentials">See credentials</a></p>
-      </template>
-      <template id="a-reach">
-        <p>Message him on <a href="https://wa.me/16472733595?text=Hi%20Ganesh%2C%20I%20found%20your%20website%20and%20would%20like%20to%20connect." target="_blank" rel="noopener">WhatsApp at +1 (647) 273-3595</a>, email <a href="mailto:gsubrama94@outlook.com">gsubrama94@outlook.com</a> or connect on <a href="https://www.linkedin.com/in/ganesh-s-aa0b27b/" target="_blank" rel="noopener">LinkedIn</a>. He's based in Toronto, Ontario.</p>
-      </template>
     </section>
 
     <!-- CLIENTS -->
-    <section class="clients wrap rv" aria-labelledby="clients-label">
+    <section class="clients wrap" aria-labelledby="clients-label">
       <p class="clients-label" id="clients-label">Critical platforms delivered for</p>
       <ul class="clients-list">
         <li>BMO</li><li>TD</li><li>Scotiabank</li><li>ICBC</li><li>Dell</li><li>IBM</li><li>Toyota Canada</li>
       </ul>
     </section>
 
-    <!-- ABOUT -->
-    <section class="sec wrap" id="about">
-      <div class="about">
-        <div class="about-copy rv">
-          <p class="kicker"><span class="prompt">$</span> cat about.md</p>
-          <h2 class="sec-title">Safe, auditable change <span class="grad">at enterprise scale.</span></h2>
-          <div class="about-text">
-            <p>I'm a senior DevOps consultant with 20 years of enterprise infrastructure experience across banking, insurance, government and technology, working with clients including <strong>BMO, TD, Scotiabank, ICBC and Dell</strong>. I hold a Bachelor of Engineering in Computer Systems Design Engineering from <strong>Carleton University</strong> in Ottawa.</p>
-            <p>I specialize in infrastructure-as-code, CI/CD automation and cloud data platforms, using <strong>Terraform, GitHub Actions, Ansible, AWS and Snowflake</strong> to deliver governed, auditable and repeatable environments.</p>
-            <p>That work rests on a deep foundation in high-availability architecture, middleware and master data management: five-nines platforms, large-scale migrations including Dell's 2-billion-record MDM implementation, and leading onshore and offshore teams.</p>
-          </div>
-        </div>
-        <figure class="terminal rv" style="--d:1" aria-label="A Terraform plan summarizing Ganesh's profile">
-          <div class="terminal-bar" aria-hidden="true">
-            <i></i><i></i><i></i>
-            <span class="terminal-title">~/career</span>
-          </div>
-<pre><code><span class="t-prompt">$</span> <span class="t-cmd">terraform plan -out=career.tfplan</span>
-
-  <span class="t-add">+</span> resource <span class="t-str">"engineer"</span> <span class="t-str">"ganesh"</span> {
-      <span class="t-add">+</span> <span class="t-key">role</span>    = <span class="t-str">"Senior DevOps Lead"</span>
-      <span class="t-add">+</span> <span class="t-key">years</span>   = <span class="t-num">20</span>
-      <span class="t-add">+</span> <span class="t-key">clients</span> = [<span class="t-str">"BMO"</span>, <span class="t-str">"TD"</span>, <span class="t-str">"Scotiabank"</span>,
-                   <span class="t-str">"ICBC"</span>, <span class="t-str">"Dell"</span>]
-      <span class="t-add">+</span> <span class="t-key">iac</span>     = [<span class="t-str">"Terraform"</span>, <span class="t-str">"Ansible"</span>]
-      <span class="t-add">+</span> <span class="t-key">cloud</span>   = [<span class="t-str">"AWS"</span>, <span class="t-str">"Snowflake"</span>]
-      <span class="t-add">+</span> <span class="t-key">ai</span>      = [<span class="t-str">"Claude"</span>, <span class="t-str">"MCP"</span>]
-      <span class="t-add">+</span> <span class="t-key">ci_cd</span>   = <span class="t-str">"GitHub Actions"</span>
-      <span class="t-add">+</span> <span class="t-key">sla</span>     = <span class="t-str">"99.999%"</span>
-    }
-
-<span class="t-bold">Plan:</span> <span class="t-add">1 to add</span>, 0 to change, 0 to destroy.
-<span class="t-prompt">$</span> <span class="t-cmd">terraform apply career.tfplan</span><span class="cursor" aria-hidden="true"></span></code></pre>
-        </figure>
-      </div>
-    </section>
-
     <!-- IMPACT -->
     <section class="sec wrap" id="impact">
-      <div class="sec-head rv">
-        <p class="kicker"><span class="prompt">$</span> terraform output impact</p>
-        <h2 class="sec-title">Proof, not adjectives.</h2>
+      <div class="sec-head">
+        <div class="sec-head-copy">
+          <p class="kicker"><span class="prompt">$</span> terraform output impact</p>
+          <h2 class="sec-title">Proof, not adjectives.</h2>
+        </div>
       </div>
-      <dl class="stats">
-        <div class="stat spot rv" style="--d:0"><dt>Years in enterprise infrastructure</dt><dd><span class="num" data-count="20">20</span><span class="suf">+</span></dd></div>
-        <div class="stat stat-wide spot rv" style="--d:1"><dt>SLA on platforms I designed and ran</dt><dd><span class="num">99.999</span><span class="suf">%</span></dd></div>
-        <div class="stat spot rv" style="--d:2"><dt>Records migrated for Dell's global MDM</dt><dd><span class="num" data-count="2">2</span><span class="suf">B</span></dd></div>
-        <div class="stat spot rv" style="--d:3"><dt>Servers administered at IBM</dt><dd><span class="num" data-count="1000">1,000</span><span class="suf">+</span></dd></div>
-        <div class="stat spot rv" style="--d:4"><dt>Production AI features built on Claude</dt><dd><span class="num" data-count="5">5</span></dd></div>
-        <div class="stat spot rv" style="--d:5"><dt>MCP tools behind OAuth 2.1</dt><dd><span class="num" data-count="11">11</span></dd></div>
+      <dl class="stats" id="statsGrid">
+        <div class="stat" data-tags="all devops snowflake"><dd><span class="num">20</span><span class="suf">+</span></dd><dt>Years in enterprise infrastructure</dt></div>
+        <div class="stat" data-tags="all devops"><dd><span class="num">99.999</span><span class="suf">%</span></dd><dt>SLA on platforms designed &amp; run</dt></div>
+        <div class="stat" data-tags="all devops snowflake"><dd><span class="num">2</span><span class="suf">B</span></dd><dt>Records migrated (Dell global MDM)</dt></div>
+        <div class="stat" data-tags="all devops"><dd><span class="num">1,000</span><span class="suf">+</span></dd><dt>Servers administered at IBM</dt></div>
+        <div class="stat" data-tags="all ai"><dd><span class="num">5</span></dd><dt>Production AI features on Claude</dt></div>
+        <div class="stat" data-tags="all ai devops"><dd><span class="num">11</span></dd><dt>MCP tools behind OAuth 2.1</dt></div>
       </dl>
     </section>
 
-    <!-- APPROACH -->
+    <!-- INTERACTIVE GOVERNANCE PIPELINE SIMULATOR -->
     <section class="sec wrap" id="approach">
-      <div class="sec-head rv">
-        <p class="kicker"><span class="prompt">$</span> cat CONTRIBUTING.md</p>
-        <h2 class="sec-title">AI speed. <span class="grad"><span class="nowrap">Human-approved</span> change.</span></h2>
-        <p class="sec-sub">AI makes me faster, but it never gets to skip review. Every infrastructure change takes the same path from idea to production.</p>
-      </div>
-      <ol class="flow">
-        <li class="flow-step rv" style="--d:0">
-          <span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span>
-          <h3><span class="flow-n">01</span> Draft with AI</h3>
-          <p>Claude in VS Code speeds up code generation, automation and troubleshooting.</p>
-        </li>
-        <li class="flow-step rv" style="--d:1">
-          <span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
-          <h3><span class="flow-n">02</span> Plan</h3>
-          <p>Terraform saves an explicit plan, so the change is visible before anything runs.</p>
-        </li>
-        <li class="flow-step rv" style="--d:2">
-          <span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg></span>
-          <h3><span class="flow-n">03</span> Review</h3>
-          <p>A person reviews and approves that exact plan. Nothing unreviewed reaches production.</p>
-        </li>
-        <li class="flow-step rv" style="--d:3">
-          <span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg></span>
-          <h3><span class="flow-n">04</span> Apply</h3>
-          <p>GitHub Actions applies only the reviewed plan, per environment, with a full audit trail.</p>
-        </li>
-        <li class="flow-step rv" style="--d:4">
-          <span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
-          <h3><span class="flow-n">05</span> Verify</h3>
-          <p>Drift detection across DEV, QA and PROD, with rollback runbooks ready.</p>
-        </li>
-      </ol>
-    </section>
-
-    <!-- AI WORK -->
-    <section class="sec wrap" id="ai">
-      <div class="sec-head rv">
-        <p class="kicker"><span class="prompt">$</span> ls ~/projects</p>
-        <h2 class="sec-title">Production AI, built end to end.</h2>
-        <p class="sec-sub">Alongside my consulting work, I'm designing, building and running a full-stack AI platform. It's private and pre-launch, so this shows how it's built rather than what it does.</p>
-      </div>
-
-      <div class="bento">
-        <article class="tile tile-xl spot rv" style="--d:0">
-          <p class="pill"><span class="live" aria-hidden="true"></span>Private · pre-launch</p>
-          <h3>Full-stack AI platform</h3>
-          <p>Web and Android, from architecture and code to infrastructure and operations: Next.js 16, React 19 and TypeScript on Supabase Postgres, an Expo Android app, and delivery through Vercel and GitHub Actions.</p>
-          <dl class="mini-stats">
-            <div><dt>AI features on Claude</dt><dd>5</dd></div>
-            <div><dt>Read-only MCP tools</dt><dd>11</dd></div>
-            <div><dt>Production integrations</dt><dd>14</dd></div>
-            <div><dt>Row-level security policies</dt><dd>76</dd></div>
-          </dl>
-          <ul class="tags" aria-label="Technologies">
-            <li class="hot">Claude API</li><li class="hot">MCP</li><li>OAuth 2.1</li><li>TypeScript</li><li>Next.js 16</li><li>Supabase</li><li>pgmq</li><li>Stripe Connect</li><li>Runway</li><li>Expo</li><li>Vercel</li><li>Sentry</li>
-          </ul>
-        </article>
-
-        <article class="tile spot rv" style="--d:1">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></span>
-          <h3>MCP server</h3>
-          <p>11 read-only tools over stateless Streamable HTTP. OAuth 2.1 with RFC 9728 metadata, MFA step-up consent and per-user rate limits.</p>
-        </article>
-
-        <article class="tile spot rv" style="--d:2">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-          <h3>Claude in production</h3>
-          <p>A streaming assistant, vision and PDF extraction into strict JSON schemas, and structured outputs grounded in row-level-secured data.</p>
-        </article>
-
-        <article class="tile spot rv" style="--d:3">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <h3>AI guardrails</h3>
-          <p>User content treated as data, model output validated before use, daily spend budgets and circuit breakers on public AI endpoints.</p>
-        </article>
-
-        <article class="tile spot rv" style="--d:4">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg></span>
-          <h3>AI in my day job</h3>
-          <p>Claude and Snowflake Cortex AI speed up automation, code generation and troubleshooting, plus prompt design and RAG over enterprise data.</p>
-        </article>
-      </div>
-        <figure class="schem schem-ai rv" aria-labelledby="schem-ai-cap">
-          <p class="schem-head"><span class="prompt">$</span> tree ~/ai-platform -L 1</p>
-          <div class="schem-grid">
-            <div class="zone a-cli" id="ai-cli">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><path d="M6 6.5h.01M9 6.5h.01"/></svg>Clients</p>
-              <ul class="comps">
-                <li class="comp" id="ai-web" data-links='[{"to": "ai-actions", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><path d="M6 6.5h.01M9 6.5h.01"/></svg></span><span class="comp-t"><b>Web app</b><small>Next.js 16 · React 19</small></span></li>
-                <li class="comp" id="ai-android" data-links='[{"to": "ai-actions", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><span class="comp-t"><b>Android app</b><small>Expo · React Native</small></span></li>
-                <li class="comp" id="ai-assist" data-links='[{"to": "ai-mcp", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg></span><span class="comp-t"><b>AI assistants</b><small>connect over MCP</small></span></li>
-              </ul>
-            </div>
-            <div class="zone a-edge" id="ai-edge">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01"/></svg>Vercel · serverless</p>
-              <ul class="comps">
-                <li class="comp" id="ai-actions" data-links='[{"to": "ai-pg", "label": ""}, {"to": "ai-claude", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><span class="comp-t"><b>Server actions</b><small>TypeScript</small></span></li>
-                <li class="comp hot" id="ai-mcp" data-links='[{"to": "ai-pg", "label": "read-only", "at": 0.3}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></span><span class="comp-t"><b>MCP server</b><small>11 read-only tools</small></span><span class="chip">OAuth 2.1</span></li>
-              </ul>
-            </div>
-            <div class="zone a-data" id="ai-data">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>Supabase</p>
-              <ul class="comps">
-                <li class="comp" id="ai-pg"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span><span class="comp-t"><b>Postgres</b><small>45 tables</small></span><span class="chip">RLS ×76</span></li>
-                <li class="comp" id="ai-auth"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><span class="comp-t"><b>Auth</b><small>MFA · OAuth</small></span></li>
-                <li class="comp" id="ai-queue" data-links='[{"to": "ai-notify", "label": "notify"}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h12"/></svg></span><span class="comp-t"><b>Event queue</b><small>pg_cron · pgmq</small></span></li>
-              </ul>
-            </div>
-            <div class="zone a-ext label-right" id="ai-ext">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>Providers</p>
-              <ul class="comps">
-                <li class="comp" id="ai-notify"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span class="comp-t"><b>Resend · Twilio · Expo</b><small>email · SMS · push</small></span></li>
-                <li class="comp" id="ai-stripe"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg></span><span class="comp-t"><b>Stripe Connect</b></span></li>
-                <li class="comp hot" id="ai-claude"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="comp-t"><b>Claude API</b><small>5 features</small></span></li>
-                <li class="comp" id="ai-runway"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 13 5.2 3.5a.5.5 0 0 0 .8-.4V7.9a.5.5 0 0 0-.8-.4L16 11"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span><span class="comp-t"><b>Runway</b><small>video avatar</small></span></li>
-              </ul>
-            </div>
-          </div>
-          <p class="sr-only">Web and Android apps call server actions on Vercel; AI assistants connect to an MCP server with 11 read-only tools behind OAuth 2.1. Both read Supabase Postgres, protected by 76 row-level security policies. Server actions call the Claude API and Stripe, and an event queue sends email, SMS and push notifications.</p>
-          <figcaption id="schem-ai-cap">How my private AI platform fits together. It isn't public yet, so this shows the stack, not the product.</figcaption>
-        </figure>
-        <figure class="schem schem-chat rv" aria-labelledby="schem-chat-cap">
-          <p class="schem-head"><span class="prompt">$</span> cat how-this-chat-works.md</p>
-          <div class="schem-grid">
-            <div class="zone " id="ch-page">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><path d="M6 6.5h.01M9 6.5h.01"/></svg>This page</p>
-              <ul class="comps">
-                <li class="comp" id="ch-ask" data-links='[{"to": "ch-worker", "label": "ask", "off": -8}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="comp-t"><b>Ask about Ganesh</b><small>your question</small></span></li>
-              </ul>
-            </div>
-            <div class="zone gold" id="ch-cf">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Cloudflare</p>
-              <ul class="comps">
-                <li class="comp hot" id="ch-worker" data-links='[{"to": "ch-claude", "label": "+ profile", "off": -8}, {"to": "ch-ask", "label": "stream", "off": 8}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="comp-t"><b>Worker</b><small>origin allowlist · rate limit · secret key</small></span></li>
-              </ul>
-            </div>
-            <div class="zone " id="ch-ant">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg>Anthropic</p>
-              <ul class="comps">
-                <li class="comp" id="ch-claude" data-links='[{"to": "ch-worker", "label": "stream", "off": 8}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></span><span class="comp-t"><b>Claude Opus 5.5</b><small>prompt-cached profile</small></span></li>
-              </ul>
-            </div>
-          </div>
-          <p class="sr-only">Your question goes from this page to a Cloudflare Worker, which checks the origin, applies a rate limit and adds the secret key, then asks Claude Opus 5.5 with a cached copy of my profile. The answer streams back through the Worker to the page.</p>
-          <figcaption id="schem-chat-cap">How the Ask about Ganesh chat on this page works. I built the Worker myself.</figcaption>
-        </figure>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section class="sec wrap" id="experience">
-      <div class="sec-head split">
-        <div class="rv">
-          <p class="kicker"><span class="prompt">$</span> cd ~/experience</p>
-          <h2 class="sec-title">20 years, one <span class="nowrap">through-line:</span> <span class="grad">safe change at scale.</span></h2>
+      <div class="sec-head">
+        <div class="sec-head-copy">
+          <p class="kicker"><span class="prompt">$</span> cat CONTRIBUTING.md</p>
+          <h2 class="sec-title">AI speed. <span class="grad">Human-approved change.</span></h2>
+          <p class="sec-sub">Click any gate — or run the 1-click simulation — to inspect the exact artifacts between an AI-assisted draft and production.</p>
         </div>
-        <figure class="terminal rv" style="--d:1" aria-label="Career history written as a git log">
-          <div class="terminal-bar" aria-hidden="true">
-            <i></i><i></i><i></i>
-            <span class="terminal-title">~/experience</span>
+        <button type="button" class="btn btn-grad" id="runSimBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          <span id="runSimLabel">Run Pipeline Simulation</span>
+        </button>
+      </div>
+
+      <div class="panel">
+        <div class="gate-grid" role="tablist" aria-label="Change governance gates">
+          <button type="button" class="gate-btn" role="tab" aria-selected="true" data-gate="0">
+            <div class="gate-top"><span class="gate-num">01</span><span class="gate-tag">Draft</span></div>
+            <h3>Draft with AI</h3>
+            <p>Claude in VS Code</p>
+          </button>
+          <button type="button" class="gate-btn" role="tab" aria-selected="false" data-gate="1">
+            <div class="gate-top"><span class="gate-num">02</span><span class="gate-tag">Artifact</span></div>
+            <h3>Plan</h3>
+            <p>Explicit saved .tfplan</p>
+          </button>
+          <button type="button" class="gate-btn" role="tab" aria-selected="false" data-gate="2">
+            <div class="gate-top"><span class="gate-num">03</span><span class="gate-tag">Gate</span></div>
+            <h3>Human Review</h3>
+            <p>Explicit approval</p>
+          </button>
+          <button type="button" class="gate-btn" role="tab" aria-selected="false" data-gate="3">
+            <div class="gate-top"><span class="gate-num">04</span><span class="gate-tag">Deploy</span></div>
+            <h3>Apply</h3>
+            <p>DEV → QA → PROD</p>
+          </button>
+          <button type="button" class="gate-btn" role="tab" aria-selected="false" data-gate="4">
+            <div class="gate-top"><span class="gate-num">05</span><span class="gate-tag">Audit</span></div>
+            <h3>Verify Drift</h3>
+            <p>Live state check</p>
+          </button>
+        </div>
+
+        <div class="gate-stage">
+          <div class="gate-info">
+            <div>
+              <p class="gate-kicker" id="gateKicker">GATE 01 · AI-ASSISTED AUTHORING</p>
+              <h3 id="gateTitle">Draft IaC faster without bypassing standards</h3>
+              <p id="gateDesc"></p>
+            </div>
+            <div class="gate-checks" id="gateChecks"></div>
           </div>
-<pre><code><span class="t-prompt">$</span> <span class="t-cmd">git log --oneline --reverse</span>
-<span class="t-str">0c4a2e1</span> <span class="t-ref">(tag: 2004)</span> <span class="t-bold">B.Eng, Carleton University</span>
-<span class="t-str">a37d915</span> <span class="t-ref">(tag: 2004)</span> Java developer, then DBA
-<span class="t-str">5d2f8a3</span> <span class="t-ref">(tag: 2006)</span> Middleware, IBM + Lafarge
-<span class="t-str">e81b6c4</span> <span class="t-ref">(tag: 2010)</span> Scotiabank, Toyota, TD
-<span class="t-str">7a3e9c2</span> <span class="t-ref">(tag: 2013)</span> MDM infra: ICBC, Dell
-<span class="t-str">4be81d0</span> <span class="t-ref">(tag: 2016)</span> MDM Architect, BMO
-<span class="t-str">9f2c1a7</span> <span class="t-ref">(<span class="t-head">HEAD -&gt; main</span>)</span> <span class="t-bold">Senior DevOps Lead</span></code></pre>
-        </figure>
+
+          <figure class="terminal">
+            <div class="terminal-bar">
+              <span class="t-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span id="gateFile">pr-412 / snowflake-rbac.tf</span>
+              <span class="t-ok" id="gateStatus">● drafted</span>
+            </div>
+            <pre><code id="gateCode"></code></pre>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLICKABLE ARCHITECTURE SCHEMATIC INSPECTOR -->
+    <section class="sec wrap" id="architectures">
+      <div class="sec-head">
+        <div class="sec-head-copy">
+          <p class="kicker"><span class="prompt">$</span> tree ~/architectures</p>
+          <h2 class="sec-title">Inspect the systems <span class="grad">behind the resume.</span></h2>
+          <p class="sec-sub">Switch systems and click any component node to inspect how RBAC, OAuth 2.1, RLS, and five-nines failover are engineered.</p>
+        </div>
+        <div class="tab-bar" role="tablist" aria-label="Architecture blueprints">
+          <button type="button" class="tab-btn" role="tab" aria-selected="true" data-arch="snowflake">Snowflake / AWS</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-arch="ai">Private AI + MCP</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-arch="mdm">5-Nines MDM</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="arch-meta-row">
+          <span class="kicker" style="margin:0" id="archCmd">$ terraform graph --project=momentum-snowflake</span>
+          <span style="color:var(--muted)">Click any component to highlight connected paths &amp; inspect details</span>
+        </div>
+        <div class="arch-nodes" id="archNodes"></div>
+        <div class="arch-detail" aria-live="polite">
+          <div>
+            <span class="gate-kicker" id="nodeZone">Snowflake</span>
+            <h3 id="nodeTitle">Openflow + Medallion</h3>
+            <p id="nodeDesc"></p>
+          </div>
+          <div>
+            <p class="clients-label" style="margin-bottom:10px">Controls &amp; Stack</p>
+            <ul class="tags" id="nodeTags"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE WITH EXPANDABLE DEEP-DIVES -->
+    <section class="sec wrap" id="experience">
+      <div class="sec-head">
+        <div class="sec-head-copy">
+          <p class="kicker"><span class="prompt">$</span> cd ~/experience</p>
+          <h2 class="sec-title">20 years, one through-line: <span class="grad">safe change at scale.</span></h2>
+        </div>
+        <button type="button" class="btn btn-glass" id="toggleAllJobs">Expand all deep-dives</button>
       </div>
 
       <div class="jobs">
-        <article class="job now rv">
-          <div class="job-meta">
-            <p class="job-date">Feb 2026 – Present</p>
-            <p class="job-where">Toronto, ON</p>
+        <article class="job now" data-tags="all devops snowflake ai">
+          <div class="job-top">
+            <div>
+              <h3>Senior DevOps Lead <span class="badge">Current</span></h3>
+              <p class="job-org">Brainridge Consulting · Client: Momentum Financial · Toronto, ON</p>
+            </div>
+            <span class="job-date">Feb 2026 – Present</span>
           </div>
-          <div class="job-body">
-            <h3>Senior DevOps Lead <span class="badge">Current</span></h3>
-            <p class="job-org">Brainridge Consulting · Client: Momentum Financial</p>
-            <p class="job-impact">Building a new enterprise Snowflake platform on AWS, entirely as code.</p>
-            <ul class="ticks">
-              <li>Terraform for Snowflake across DEV, QA and PROD: databases, warehouses, roles and grants.</li>
-              <li>GitHub Actions with plan-gated deployments, so every change ships from a reviewed, saved plan.</li>
-              <li>RBAC at scale, PII governance, and a live drift-detection dashboard across all three environments.</li>
+          <p class="job-impact">Building Momentum Financial's new enterprise Snowflake data platform on AWS, entirely as code across DEV, QA and PROD.</p>
+          <div class="job-foot">
+            <ul class="tags">
+              <li class="hot">Snowflake</li><li>SPCS</li><li>Openflow</li><li class="hot">Terraform</li><li>GitHub Actions</li><li>AWS</li><li>dbt</li><li>Cortex AI</li><li>Claude</li>
             </ul>
-            <ul class="tags"><li class="hot">Snowflake</li><li>SPCS</li><li>Terraform</li><li>GitHub Actions</li><li>AWS</li><li>dbt</li><li>Cortex AI</li><li>Claude</li></ul>
+            <button type="button" class="expand-btn" aria-expanded="false">Technical deep-dive ▾</button>
           </div>
-        <figure class="schem schem-snow rv job-arch" aria-labelledby="schem-snow-cap">
-          <p class="schem-head"><span class="prompt">$</span> terraform graph | render <span class="t-com"># simplified</span></p>
-          <div class="schem-grid">
-            <div class="zone a-src" id="sn-src" data-links='[{"to": "sn-openflow", "label": "EAI"}]'>
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>Sources</p>
-              <ul class="comps">
-                <li class="comp" id="sn-sftp"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg></span><span class="comp-t"><b>SFTP</b></span></li>
-                <li class="comp" id="sn-api"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span><span class="comp-t"><b>APIs</b></span></li>
-                <li class="comp" id="sn-repo"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 3v12"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></span><span class="comp-t"><b>GitHub repos</b><small>Git integration</small></span></li>
-              </ul>
-            </div>
-            <div class="zone a-aws" id="sn-aws">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>AWS</p>
-              <ul class="comps">
-                <li class="comp" id="sn-rds" data-links='[{"to": "sn-openflow", "label": "EAI"}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span><span class="comp-t"><b>RDS</b><small>via NLB</small></span></li>
-                <li class="comp" id="sn-s3"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg></span><span class="comp-t"><b>S3</b></span></li>
-                <li class="comp" id="sn-secrets"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><span class="comp-t"><b>Secrets Manager</b></span></li>
-              </ul>
-            </div>
-            <div class="zone snow a-snow" id="sn-snow">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2"/></svg>Snowflake</p>
-              <ul class="comps">
-                <li class="comp hot c-flow" id="sn-openflow" data-links='[{"to": "sn-bronze", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 13c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/><path d="M2 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></svg></span><span class="comp-t"><b>Openflow</b><small>managed ingestion</small></span></li>
-                <li class="comp bronze c-bronze" id="sn-bronze" data-links='[{"to": "sn-silver", "label": "dbt"}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span><span class="comp-t"><b>Bronze</b><small>raw</small></span></li>
-                <li class="comp silver c-silver" id="sn-silver" data-links='[{"to": "sn-gold", "label": "dbt"}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span><span class="comp-t"><b>Silver</b><small>cleaned</small></span></li>
-                <li class="comp gold c-gold" id="sn-gold" data-links='[{"to": "sn-work", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span><span class="comp-t"><b>Gold</b><small>business-ready</small></span></li>
-                <li class="comp c-spcs" id="sn-spcs"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><span class="comp-t"><b>SPCS</b><small>container services</small></span></li>
-              </ul><p class="zone-foot"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>RBAC at scale</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>PII tags &amp; policies</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Drift detection</span></p>
-            </div>
-            <div class="zone a-work" id="sn-work">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Workloads</p>
-              <ul class="comps">
-                <li class="comp" id="sn-ds"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6.5L4.5 19a1.5 1.5 0 0 0 1.3 2.2h12.4a1.5 1.5 0 0 0 1.3-2.2L14 9.5V3"/><path d="M7 15h10"/></svg></span><span class="comp-t"><b>Data science</b></span></li>
-                <li class="comp" id="sn-eng"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span><span class="comp-t"><b>Engineering</b></span></li>
-              </ul>
-            </div>
-            <div class="zone gold a-gh" id="sn-gh" data-links='[{"to": "sn-snow", "label": "manages", "kind": "manage", "off": 70, "wide": true}, {"to": "sn-aws", "label": "manages", "kind": "manage", "off": -70, "wide": true}]'>
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 3v12"/><path d="M18 9a9 9 0 0 1-9 9"/></svg>GitHub Actions + Terraform</p>
-              <ul class="comps">
-                <li class="comp" id="sn-pr" data-links='[{"to": "sn-plan", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><path d="M6 9v12"/></svg></span><span class="comp-t"><b>Pull request</b></span></li>
-                <li class="comp" id="sn-plan" data-links='[{"to": "sn-approve", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></svg></span><span class="comp-t"><b>terraform plan</b><small>saved plan</small></span></li>
-                <li class="comp hot" id="sn-approve" data-links='[{"to": "sn-apply", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg></span><span class="comp-t"><b>Approval</b><small>human review</small></span></li>
-                <li class="comp" id="sn-apply"><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z"/></svg></span><span class="comp-t"><b>terraform apply</b><small>DEV → QA → PROD</small></span></li>
-              </ul>
-            </div>
-          </div>
-          <p class="sr-only">Data flows from SFTP, API and GitHub sources, and from AWS RDS through External Access Integrations, into Openflow; then into the Bronze layer, through dbt to Silver and Gold, and on to data science and engineering workloads. Snowpark Container Services run inside Snowflake. Pull requests go through terraform plan, human approval and terraform apply, and GitHub Actions with Terraform manage both the Snowflake and AWS resources.</p>
-          <figcaption id="schem-snow-cap">Simplified schematic of the Snowflake data platform I'm building for Momentum Financial.</figcaption>
-        </figure>
-        </article>
-
-        <article class="job rv">
-          <div class="job-meta">
-            <p class="job-date">Aug 2016 – Feb 2026</p>
-            <p class="job-where">Toronto, ON</p>
-          </div>
-          <div class="job-body">
-            <h3>MDM Architect</h3>
-            <p class="job-org">BMO</p>
-            <p class="job-impact">Nearly a decade owning BMO's enterprise master data platform, 24/7.</p>
+          <div class="job-deep" hidden>
             <ul class="ticks">
-              <li>Led the IBM MDM V11.6 implementation and the platform migration from V10.1.</li>
-              <li>Automated builds, patching and security fix packs with Ansible, and built CI/CD for MDM releases.</li>
-              <li>Owned production around the clock and directed offshore teams.</li>
+              <li>Led the build of a new AWS-hosted Snowflake environment, onboarding SFTP, API, AWS RDS and GitHub sources into a medallion (Bronze/Silver/Gold) architecture.</li>
+              <li>Designed and maintained Terraform for Snowflake across DEV, QA and PROD — databases, schemas, warehouses, account &amp; database roles, grants, and full Snowpark Container Services (SPCS) builds.</li>
+              <li>Built environment-specific GitHub Actions plan/apply workflows so every production change ships from a human-reviewed, saved Terraform plan.</li>
+              <li>Implemented RBAC at scale, PII governance via tags &amp; policies, External Access Integrations (RDS via NLB) with Secrets Manager, and warehouse auto-suspend/rightsizing.</li>
+              <li>Built a live inventory and drift-detection dashboard (Python, Snowflake metadata, Terraform state, HTML/JS) comparing objects, network rules, policies and grants across all three environments.</li>
             </ul>
-            <ul class="tags"><li>IBM InfoSphere MDM</li><li>Ansible</li><li>CI/CD</li><li>DB2</li><li>MQ</li><li>DataPower</li><li>RHEL</li></ul>
           </div>
         </article>
 
-        <article class="job rv">
-          <div class="job-meta">
-            <p class="job-date">Sep 2013 – Jul 2016</p>
-            <p class="job-where">Toronto · Vancouver · Austin</p>
-          </div>
-          <div class="job-body">
-            <h3>MDM Infrastructure Architect</h3>
-            <p class="job-org">Infotrellis · Clients: ICBC, Dell and more</p>
-            <p class="job-impact">Five-nines platforms on the IBM stack, with SLAs agreed with CIOs.</p>
-            <ul class="ticks">
-              <li>Owned infrastructure for Dell's 2-billion-record global MDM migration.</li>
-              <li>Built ICBC's DEV, QA, Pilot, PROD and DR environments with hardened security.</li>
-              <li>Sat on client steering committees and trained the offshore delivery team.</li>
-            </ul>
-            <ul class="tags"><li>WebSphere</li><li>DataStage</li><li>Oracle</li><li>DB2</li><li>MQ</li></ul>
-          </div>
-        <figure class="schem schem-mdm rv job-arch" aria-labelledby="schem-mdm-cap">
-          <p class="schem-head"><span class="prompt">$</span> ls ~/mdm/environments</p>
-          <div class="schem-grid">
-            <div class="zone " id="md-zone">
-              <p class="zone-label"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.01M6 17.5h.01"/></svg>IBM InfoSphere MDM · WebSphere 8 · Oracle 11g</p>
-              <ul class="comps">
-                <li class="comp" id="md-dev" data-links='[{"to": "md-qa", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span><span class="comp-t"><b>DEV</b><small>build &amp; automate</small></span></li>
-                <li class="comp" id="md-qa" data-links='[{"to": "md-pilot", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span class="comp-t"><b>QA</b><small>test</small></span></li>
-                <li class="comp" id="md-pilot" data-links='[{"to": "md-prod", "label": ""}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="comp-t"><b>Pilot</b><small>prove at scale</small></span></li>
-                <li class="comp hot" id="md-prod" data-links='[{"to": "md-dr", "label": "replicate", "off": -12}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="comp-t"><b>PROD</b><small>five-nines</small></span><span class="chip">99.999%</span></li>
-                <li class="comp c-dr" id="md-dr" data-links='[{"to": "md-prod", "label": "failover", "off": 12}]'><span class="comp-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5M3 21v-5h5"/></svg></span><span class="comp-t"><b>DR</b><small>disaster recovery</small></span></li>
-              </ul><p class="zone-foot"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Active Directory (LDAP)</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Hardened security</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>SLA agreed with CIOs</span></p>
+        <article class="job" data-tags="all devops">
+          <div class="job-top">
+            <div>
+              <h3>MDM Architect</h3>
+              <p class="job-org">BMO · Toronto, ON</p>
             </div>
+            <span class="job-date">Aug 2016 – Feb 2026</span>
           </div>
-          <p class="sr-only">Releases are promoted from DEV to QA, then Pilot, then PROD, which runs at a 99.999% SLA and replicates to a disaster-recovery environment.</p>
-          <figcaption id="schem-mdm-cap">The environment path I built for ICBC's and Dell's MDM platforms.</figcaption>
-        </figure>
+          <p class="job-impact">Nearly a decade owning BMO's enterprise IBM InfoSphere MDM platform 24/7, automating builds, security patching and release promotion.</p>
+          <div class="job-foot">
+            <ul class="tags">
+              <li class="hot">IBM InfoSphere MDM</li><li class="hot">Ansible</li><li>CI/CD</li><li>DB2</li><li>MQ</li><li>DataPower</li><li>RHEL</li><li>Q Replication</li>
+            </ul>
+            <button type="button" class="expand-btn" aria-expanded="false">Technical deep-dive ▾</button>
+          </div>
+          <div class="job-deep" hidden>
+            <ul class="ticks">
+              <li>Led the IBM MDM V11.6 implementation and platform migration from V10.1 infrastructure.</li>
+              <li>Automated MDM builds, patching and security fix packs mandated by BMO's vulnerability management committee using Ansible and shell scripting.</li>
+              <li>Built CI/CD pipelines standardizing release promotion from non-production to production, owned 24/7 operations, directed offshore teams, and onboarded consuming apps under MDM governance.</li>
+            </ul>
+          </div>
         </article>
 
-        <article class="job rv">
-          <div class="job-meta">
-            <p class="job-date">2004 – 2013</p>
-            <p class="job-where">Toronto area</p>
+        <article class="job" data-tags="all devops snowflake">
+          <div class="job-top">
+            <div>
+              <h3>MDM Infrastructure Architect</h3>
+              <p class="job-org">Infotrellis · Clients: Dell, ICBC, CBSA, ProQuest &amp; more · Toronto / Vancouver / Austin</p>
+            </div>
+            <span class="job-date">Sep 2013 – Jul 2016</span>
           </div>
-          <div class="job-body">
-            <h3>Middleware consultant &amp; engineer</h3>
-            <p class="job-org">TD Canada Trust · IBM · Toyota Canada · Scotiabank · Lafarge</p>
-            <p class="job-impact">The foundation: 24/7 production, high availability and automation.</p>
-            <ul class="ticks">
-              <li>Administered 1,000+ AIX, Windows and Linux servers at IBM.</li>
-              <li>Owned 100% uptime for revenue-critical environments at Lafarge.</li>
-              <li>Started as a Java developer and DBA after my B.Eng at Carleton.</li>
+          <p class="job-impact">Delivered highly available five-nines (99.999%) platforms agreed with CIOs, including Dell's 2-billion-record global MDM migration.</p>
+          <div class="job-foot">
+            <ul class="tags">
+              <li class="hot">99.999% SLA</li><li>IBM InfoSphere MDM</li><li>WebSphere 8</li><li>Oracle 11g</li><li>DataStage</li><li>QualityStage</li><li>LDAP / SSO</li>
             </ul>
+            <button type="button" class="expand-btn" aria-expanded="false">Technical deep-dive ▾</button>
+          </div>
+          <div class="job-deep" hidden>
+            <ul class="ticks">
+              <li><strong>Dell US (Austin, TX):</strong> Owned infrastructure for Dell's global MDM migration of 2 billion records to a 99.999% SLA — regarded as the world's largest MDM implementation at the time.</li>
+              <li><strong>ICBC (Vancouver, BC):</strong> Built DEV, QA, Pilot, PROD and DR environments on WebSphere 8 and Oracle 11g with DataStage/QualityStage, LDAP integration, and hardened security standards.</li>
+              <li>Represented the infrastructure practice on client steering committees and trained the offshore delivery team in India.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job" data-tags="all devops">
+          <div class="job-top">
+            <div>
+              <h3>Middleware Consultant &amp; Systems Engineer</h3>
+              <p class="job-org">TD Canada Trust · IBM · Toyota Canada · Scotiabank · Lafarge · Harmony Logistics · Exceed Tech</p>
+            </div>
+            <span class="job-date">2004 – 2013</span>
+          </div>
+          <p class="job-impact">The foundation: 1,000+ AIX/Linux/Windows servers at IBM, 100% revenue-critical uptime at Lafarge, and automated bank middleware rollouts.</p>
+          <div class="job-foot">
+            <ul class="tags">
+              <li>1,000+ Servers</li><li>WebSphere</li><li>MQ &amp; DataPower</li><li>Jython / Jacl</li><li>AIX &amp; RHEL</li><li>DBA &amp; Java</li>
+            </ul>
+            <button type="button" class="expand-btn" aria-expanded="false">See 2004–2013 timeline ▾</button>
+          </div>
+          <div class="job-deep" hidden>
+            <div class="early-grid">
+              <div class="early-item"><strong>TD Canada Trust (2012–2013)</strong>Architected and tuned InfoSphere MDM environments across DEV/SYS/PAT/PROD with production-readiness compliance sign-off.</div>
+              <div class="early-item"><strong>IBM · National Bank Migration (2011–2012)</strong>Led middleware server remediation and change execution for account migration.</div>
+              <div class="early-item"><strong>Toyota Canada &amp; Scotiabank (2010)</strong>24/7 WebSphere, MQ and ESB operations with Jacl/Jython deployment automation.</div>
+              <div class="early-item"><strong>Lafarge &amp; IBM (2006–2010)</strong>100% uptime on revenue-critical Lafarge environments; administered 1,000+ servers at IBM.</div>
+              <div class="early-item"><strong>Harmony Logistics (2005–2006)</strong>Database Administrator.</div>
+              <div class="early-item"><strong>Exceed Tech (2004)</strong>Java Developer following B.Eng at Carleton University.</div>
+            </div>
           </div>
         </article>
       </div>
-      <p class="more rv"><a href="assets/Ganesh-Subramaniam-Resume.pdf" download>Full details in my resume (PDF)
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
     </section>
 
-    <!-- TOOLKIT -->
+    <!-- SEARCHABLE TOOLKIT -->
     <section class="sec wrap" id="toolkit">
-      <div class="sec-head rv">
-        <p class="kicker"><span class="prompt">$</span> ls ~/toolkit</p>
-        <h2 class="sec-title">The stack I work in.</h2>
+      <div class="sec-head">
+        <div class="sec-head-copy">
+          <p class="kicker"><span class="prompt">$</span> ls ~/toolkit</p>
+          <h2 class="sec-title">The stack I work in.</h2>
+        </div>
+        <input type="search" class="skill-search" id="skillSearch" placeholder="Filter skills (e.g. Terraform, MCP, SPCS)…" aria-label="Filter technical skills">
       </div>
-      <div class="kit">
-        <figure class="kit-photo rv">
+
+      <div class="toolkit-layout">
+        <figure class="kit-photo">
           <img src="assets/img/snowflake-event.jpg" width="720" height="960" alt="Ganesh giving a thumbs-up next to the Snowflake polar bear mascot at a Snowflake conference" loading="lazy">
           <figcaption><span class="cap-cmd"><span class="prompt">$</span> snow connection test</span>Keeping up with the community at Snowflake events.</figcaption>
         </figure>
-        <div class="kit-groups">
-          <div class="kit-group rv" style="--d:0"><h3>AI</h3><ul class="tags"><li class="hot">Claude API</li><li class="hot">MCP</li><li>Snowflake Cortex AI</li><li>RAG</li><li>Prompt design</li><li>Structured outputs</li></ul></div>
-          <div class="kit-group rv" style="--d:1"><h3>Cloud &amp; data</h3><ul class="tags"><li class="hot">Snowflake</li><li>SPCS</li><li>Openflow</li><li class="hot">AWS</li><li>EC2</li><li>S3</li><li>RDS</li><li>dbt</li><li>Supabase</li></ul></div>
-          <div class="kit-group rv" style="--d:2"><h3>Infrastructure-as-code &amp; CI/CD</h3><ul class="tags"><li class="hot">Terraform</li><li class="hot">GitHub Actions</li><li>Ansible</li><li>Puppet</li><li>Drift detection</li></ul></div>
-          <div class="kit-group rv" style="--d:3"><h3>Languages</h3><ul class="tags"><li>Python</li><li>TypeScript</li><li>Shell</li><li>SQL</li><li>Java</li></ul></div>
-          <div class="kit-group rv" style="--d:4"><h3>Enterprise platforms</h3><ul class="tags"><li>IBM InfoSphere MDM</li><li>WebSphere</li><li>MQ</li><li>DataPower</li><li>DB2</li><li>Oracle</li><li>RHEL</li><li>AIX</li><li>Splunk</li><li>Dynatrace</li></ul></div>
-        </div>
+        <div class="kit-groups" id="toolkitGroups"></div>
       </div>
     </section>
 
     <!-- CREDENTIALS -->
     <section class="sec wrap" id="credentials">
-      <div class="sec-head rv">
-        <p class="kicker"><span class="prompt">$</span> ls ~/credentials</p>
-        <h2 class="sec-title">Canadian engineering degree. <span class="grad">Certified across clouds.</span></h2>
+      <div class="sec-head">
+        <div class="sec-head-copy">
+          <p class="kicker"><span class="prompt">$</span> ls ~/credentials</p>
+          <h2 class="sec-title">Canadian engineering degree. <span class="grad">Certified across clouds.</span></h2>
+        </div>
       </div>
       <div class="cred-grid">
-        <article class="edu spot rv">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span>
-          <p class="pill">Education · Canada</p>
-          <h3>B.Eng, Computer Systems Design Engineering</h3>
-          <p class="edu-school">Carleton University · Ottawa, Ontario · Class of 2004</p>
+        <article class="edu">
+          <span class="badge" style="align-self:flex-start; color:var(--g1); border-color:rgba(227,184,96,0.4); background:rgba(201,151,58,0.16)">Education · Canada</span>
+          <div>
+            <h3>B.Eng, Computer Systems Design Engineering</h3>
+            <p style="color:var(--text-2); margin-top:8px">Carleton University · Ottawa, Ontario · Class of 2004</p>
+          </div>
         </article>
-        <article class="cert spot rv" style="--d:1">
-          <p class="cert-by">Microsoft</p>
-          <h3>Azure Solutions Architect Expert</h3>
-        </article>
-        <article class="cert spot rv" style="--d:2">
-          <p class="cert-by">Amazon Web Services · 2022</p>
-          <h3>AWS Certified Cloud Practitioner</h3>
-        </article>
-        <article class="cert spot rv" style="--d:3">
-          <p class="cert-by">IBM · 2022</p>
-          <h3>IBM Champion</h3>
-        </article>
-        <article class="cert spot rv" style="--d:4">
-          <p class="cert-by">Languages</p>
-          <h3>English · Tamil</h3>
-        </article>
+        <article class="cert"><p class="cert-by">Microsoft</p><h3>Azure Solutions Architect Expert</h3></article>
+        <article class="cert"><p class="cert-by">Amazon Web Services · 2022</p><h3>AWS Certified Cloud Practitioner</h3></article>
+        <article class="cert"><p class="cert-by">IBM · 2022</p><h3>IBM Champion</h3></article>
+        <article class="cert"><p class="cert-by">Languages</p><h3>English · Tamil</h3></article>
       </div>
     </section>
 
-    <!-- LIFE -->
+    <!-- LIFE / HUMAN IN THE LOOP -->
     <section class="sec wrap" id="life">
-      <div class="sec-head split">
-        <div class="rv">
+      <div class="life-top">
+        <div>
           <p class="kicker"><span class="prompt">$</span> cd ~/life</p>
           <h2 class="sec-title">The human in the loop.</h2>
-          <p class="sec-sub">Family comes first: my wife and our three kids. After that, it's sports, fishing, the grill and a 1988 Mustang project.</p>
+          <p class="sec-sub">Family comes first: my wife and our three kids. After that, it's volleyball, baseball, basketball, fishing, the grill, and a 1988 Mustang GT project.</p>
         </div>
-        <figure class="terminal rv" style="--d:1" aria-label="Weekly plans written as a crontab">
-          <div class="terminal-bar" aria-hidden="true">
-            <i></i><i></i><i></i>
-            <span class="terminal-title">~/life</span>
+        <figure class="terminal" aria-label="Weekly plans written as a crontab">
+          <div class="terminal-bar">
+            <span class="t-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>~/life</span>
+            <span>crontab -l</span>
           </div>
-<pre><code><span class="t-prompt">$</span> <span class="t-cmd">crontab -l</span>
-<span class="t-com"># family first: runs every minute</span>
-<span class="t-num">* * * * *</span>  <span class="t-cmd">family</span> <span class="t-key">--wife --kids</span>=<span class="t-num">3</span>
-<span class="t-num">@weekly</span>    <span class="t-cmd">play</span> volleyball baseball basketball
-<span class="t-num">@weekly</span>    <span class="t-cmd">fishing</span>
-<span class="t-num">@weekly</span>    <span class="t-cmd">bbq</span> <span class="t-key">--steak</span>=<span class="t-str">perfect</span> <span class="t-key">--chicken</span>=<span class="t-str">moist</span>
-<span class="t-num">@weekly</span>    <span class="t-cmd">bbq</span> <span class="t-key">--experiment</span>=<span class="t-str">raw-veggies</span>
-<span class="t-num">@weekly</span>    <span class="t-cmd">garage</span> <span class="t-key">--car</span>=<span class="t-str">mustang-88-gt</span></code></pre>
+<pre><code><span class="t-com"># family first: runs every minute</span>
+<span class="t-num">* * * * *</span>  family <span class="t-key">--wife --kids</span>=<span class="t-num">3</span>
+<span class="t-num">@weekly</span>    play volleyball baseball basketball
+<span class="t-num">@weekly</span>    fishing
+<span class="t-num">@weekly</span>    bbq <span class="t-key">--steak</span>=<span class="t-str">perfect</span> <span class="t-key">--chicken</span>=<span class="t-str">moist</span>
+<span class="t-num">@weekly</span>    garage <span class="t-key">--car</span>=<span class="t-str">mustang-88-gt</span></code></pre>
         </figure>
       </div>
-      <div class="life">
-        <figure class="life-family rv">
-          <img src="assets/img/family-illustration.jpg?v=2" width="900" height="1350" alt="Cartoon illustration of Ganesh with family: a father in a beige suit, a mother in a burgundy gown holding a toddler, a girl in a pink dress and a boy in a white tuxedo" loading="lazy">
+
+      <div class="life-grid">
+        <figure class="life-card life-family">
+          <img src="assets/img/family-illustration.jpg?v=2" width="900" height="1350" alt="Cartoon illustration of Ganesh with family" loading="lazy">
           <figcaption>Illustrated from a family photo, so our real faces stay offline.</figcaption>
         </figure>
-        <figure class="life-car rv" style="--d:1">
+
+        <figure class="life-card life-car">
           <img src="assets/img/mustang.jpg" width="1400" height="700" alt="Red 1988 Ford Mustang GT convertible with the top down" loading="lazy">
           <figcaption>
-            <strong>1988 Mustang GT convertible, 5-speed.</strong> The plan: more power, a proper V8 sound, built for the street. <a href="classic.html#garage">See the build plan</a>
-            <small>Stand-in photo: <a href="https://commons.wikimedia.org/wiki/File:1988_Ford_Mustang_GT_(11148494493).jpg" target="_blank" rel="noopener">GPS 56</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons; cropped, plate blurred.</small>
+            <strong>1988 Mustang GT convertible · 5.0L HO V8 · 5-speed manual.</strong> The plan: more power, a proper V8 sound, built for the street, not the track.
+            <div class="life-car-foot">
+              <small style="color:var(--muted)">Stand-in photo: <a href="https://commons.wikimedia.org/wiki/File:1988_Ford_Mustang_GT_(11148494493).jpg" target="_blank" rel="noopener">GPS 56</a> (CC BY 2.0)</small>
+              <button type="button" class="expand-btn" id="toggleMustang" aria-expanded="false">Inspect terraform plan (7 to change) ▾</button>
+            </div>
+            <div class="mustang-plan" id="mustangPlan" hidden>
+              <table class="plan-tbl">
+                <thead>
+                  <tr><th>Component</th><th>Current state (stock)</th><th>Desired state</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th>Engine</th><td class="cur">5.0L (302) HO V8, 225 hp / 300 lb-ft</td><td class="new">1.7-ratio roller rockers, underdrive pulleys and a tune</td></tr>
+                  <tr><th>Intake</th><td class="cur">Speed-density EFI, 60 mm throttle body</td><td class="new">Cold-air intake, 70 mm throttle body, MAF conversion</td></tr>
+                  <tr><th>Exhaust</th><td class="cur">Factory dual exhaust with catalytic H-pipe</td><td class="new">Long-tube headers, catted X-pipe, Flowmaster 40 Series</td></tr>
+                  <tr><th>Drivetrain</th><td class="cur">Borg-Warner T-5, 8.8" Traction-Lok, 2.73 gears</td><td class="new">Short-throw shifter, King Cobra clutch, 3.73 gears</td></tr>
+                  <tr><th>Suspension</th><td class="cur">Modified MacPherson struts, Quadra-Shock rear</td><td class="new">Full-length subframe connectors, lowering springs, Bilstein shocks &amp; caster/camber plates</td></tr>
+                  <tr><th>Brakes</th><td class="cur">Front disc, rear drum, 4-lug hubs</td><td class="new">5-lug conversion with SN95 Cobra brakes</td></tr>
+                  <tr><th>Wheels &amp; tires</th><td class="cur">15-inch turbine alloys, 225/60R15</td><td class="new">17-inch Cobra R-style wheels, summer performance tires</td></tr>
+                </tbody>
+              </table>
+              <div class="plan-sum"><strong>Plan:</strong> 0 to add, <span style="color:var(--amber)">7 to change</span>, 0 to destroy.</div>
+            </div>
           </figcaption>
         </figure>
-        <div class="life-minis">
-        <div class="life-mini rv" style="--d:2">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span>
-          <div><h3>BBQ</h3><p>Perfect steak, moist chicken and raw-veggie experiments.</p></div>
-        </div>
-        <div class="life-mini rv" style="--d:3">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M11.1 7.1a16.55 16.55 0 0 1 10.9 4"/><path d="M12 12a12.6 12.6 0 0 1-8.7 5"/><path d="M16.8 13.6a16.55 16.55 0 0 1-9 7.5"/><path d="M20.7 17a12.8 12.8 0 0 0-8.7-5 13.3 13.3 0 0 1 0-10"/><path d="M6.3 3.8a16.55 16.55 0 0 0 1.9 11.5"/></svg></span>
-          <div><h3>Sports</h3><p>Volleyball, baseball and basketball.</p></div>
-        </div>
-        <div class="life-mini rv" style="--d:4">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/><path d="M18 12v.5"/><path d="M16 17.93a9.77 9.77 0 0 1 0-11.86"/><path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/></svg></span>
-          <div><h3>Fishing</h3><p>Out on the water whenever I get the chance.</p></div>
-        </div>
-        <div class="life-mini rv" style="--d:5">
-          <span class="tile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.05Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg></span>
-          <div><h3>Growing up</h3><p>I grew up with a Jack Russell Terrier.</p></div>
-        </div>
-        </div>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section class="sec wrap" id="contact">
-      <div class="cta rv">
+      <div class="cta">
         <img class="cta-img" src="assets/img/ganesh.jpg" width="640" height="800" alt="" loading="lazy">
         <p class="kicker"><span class="prompt">$</span> ping ganesh</p>
         <h2 class="sec-title">Need AI speed <span class="grad">without losing control?</span></h2>
         <p class="cta-text">I'm glad to talk about DevOps, Snowflake platforms, or bringing AI into delivery safely.</p>
         <div class="cta-actions">
-          <a class="btn btn-grad" href="mailto:gsubrama94@outlook.com">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-            gsubrama94@outlook.com
-          </a>
-          <a class="btn btn-glass" href="https://www.linkedin.com/in/ganesh-s-aa0b27b/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            LinkedIn
-          </a>
-          <a class="btn btn-glass" href="https://wa.me/16472733595?text=Hi%20Ganesh%2C%20I%20found%20your%20website%20and%20would%20like%20to%20connect." target="_blank" rel="noopener" aria-label="WhatsApp +1 (647) 273-3595 (opens WhatsApp)">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
-            WhatsApp
-          </a>
-          <a class="btn btn-glass" href="assets/Ganesh-Subramaniam-Resume.pdf" download>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
-            Resume (PDF)
-          </a>
+          <button type="button" class="btn btn-grad" id="copyEmailCta">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span id="copyEmailCtaText">gsubrama94@outlook.com (Copy)</span>
+          </button>
+          <a class="btn btn-glass" href="https://www.linkedin.com/in/ganesh-s-aa0b27b/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-glass" href="https://wa.me/16472733595?text=Hi%20Ganesh%2C%20I%20found%20your%20website%20and%20would%20like%20to%20connect." target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-glass" href="assets/Ganesh-Subramaniam-Resume.pdf" download>Resume (PDF)</a>
         </div>
-        <p class="cta-loc">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Toronto, Ontario, Canada
-        </p>
+        <p style="margin-top:22px; color:var(--muted); font-size:14px">Toronto, Ontario, Canada</p>
       </div>
     </section>
   </main>
@@ -697,11 +1198,597 @@
   <footer class="ftr">
     <div class="wrap ftr-inner">
       <p>© <span id="year">2026</span> Ganesh Subramaniam</p>
-      <p class="ftr-cmd"><span class="prompt">$</span> git push origin main <span class="t-com"># plain HTML, CSS &amp; JS on GitHub Pages</span></p>
+      <p style="font-family:var(--font-mono); font-size:12.5px"><span class="prompt">$</span> git push origin main <span class="t-com"># plain HTML, CSS &amp; JS</span></p>
       <p><a href="classic.html">Prefer a terminal? See the classic version</a></p>
     </div>
   </footer>
 
-  <script src="assets/js/ai.js" defer></script>
+  <!-- COMMAND PALETTE -->
+  <div class="cmd-backdrop" id="cmdBackdrop" hidden role="dialog" aria-modal="true" aria-label="Quick command palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <span style="font-family:var(--font-mono); color:var(--accent)">$</span>
+        <input id="cmdInput" type="text" placeholder="Jump to section, switch lens, run simulation, or copy email…">
+        <button type="button" class="agent-reset" id="closeCmdBtn">ESC</button>
+      </div>
+      <ul class="cmd-list" id="cmdList"></ul>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  'use strict';
+
+  const EMAIL = 'gsubrama94@outlook.com';
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  /* Toast */
+  const toastEl = document.getElementById('toast');
+  let toastTimer;
+  const showToast = (msg) => {
+    toastEl.textContent = msg;
+    toastEl.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toastEl.hidden = true; }, 2400);
+  };
+
+  /* Copy Email */
+  const copyEmail = async (labelEl, original) => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      if (labelEl) {
+        labelEl.textContent = 'Copied!';
+        setTimeout(() => { labelEl.textContent = original; }, 1800);
+      }
+      showToast(`Copied ${EMAIL} to clipboard`);
+    } catch {
+      showToast(`Email: ${EMAIL}`);
+    }
+  };
+  document.getElementById('copyEmailHero').addEventListener('click', () =>
+    copyEmail(document.getElementById('copyEmailHeroText'), 'Copy Email')
+  );
+  document.getElementById('copyEmailCta').addEventListener('click', () =>
+    copyEmail(document.getElementById('copyEmailCtaText'), 'gsubrama94@outlook.com (Copy)')
+  );
+
+  /* Scroll progress + Scrollspy */
+  const scrollBar = document.getElementById('scrollBar');
+  const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+  const navSections = navLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const onScroll = () => {
+    const y = window.scrollY || 0;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    if (max > 0) scrollBar.style.width = `${Math.min(100, Math.max(0, (y / max) * 100))}%`;
+    let activeId = '';
+    for (const sec of navSections) {
+      if (y + 150 >= sec.offsetTop) activeId = `#${sec.id}`;
+    }
+    navLinks.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === activeId));
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Mobile drawer */
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileDrawer = document.getElementById('mobileDrawer');
+  const setDrawer = (open) => {
+    mobileDrawer.hidden = !open;
+    menuBtn.setAttribute('aria-expanded', String(open));
+  };
+  menuBtn.addEventListener('click', () => setDrawer(mobileDrawer.hidden));
+  mobileDrawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setDrawer(false)));
+
+  /* Role-Fit Lens */
+  const LENS = {
+    all: {
+      flag: 'all',
+      title: 'AI-native DevOps with <span class="grad">bank-grade governance.</span>',
+      sub: "I've spent 20 years running critical platforms for BMO, TD, Scotiabank, ICBC and Dell. Today I deliver Snowflake data platforms on AWS entirely as code, and build production AI on Claude and MCP.",
+    },
+    devops: {
+      flag: 'devops-iac',
+      title: 'Plan-gated IaC &amp; <span class="grad">five-nines reliability.</span>',
+      sub: 'Terraform, Ansible, and GitHub Actions across DEV, QA and PROD — backed by 20 years running 99.999% SLA enterprise systems, drift detection, audit trails, and rollback runbooks.',
+    },
+    snowflake: {
+      flag: 'snowflake-aws',
+      title: 'Enterprise <span class="grad">Snowflake on AWS</span> as code.',
+      sub: "Leading Momentum Financial's Snowflake platform build: SPCS, Bronze/Silver/Gold medallion layers, Openflow, dbt, RBAC at scale, PII governance, and External Access Integrations.",
+    },
+    ai: {
+      flag: 'ai-mcp',
+      title: 'Production <span class="grad">Claude &amp; MCP</span> with guardrails.',
+      sub: 'Designed and built a full-stack AI platform (Next.js 16, Expo Android, Supabase with 76 RLS policies) featuring 5 Claude API workflows, 11 read-only MCP tools behind OAuth 2.1 + MFA, and spend circuit breakers.',
+    },
+  };
+
+  const lensBtns = Array.from(document.querySelectorAll('.lens-btn'));
+  const stats = Array.from(document.querySelectorAll('#statsGrid .stat'));
+  const jobs = Array.from(document.querySelectorAll('.jobs .job'));
+
+  const setLens = (key) => {
+    const cfg = LENS[key] || LENS.all;
+    document.getElementById('lensFlag').textContent = cfg.flag;
+    document.getElementById('heroTitle').innerHTML = cfg.title;
+    document.getElementById('heroSub').textContent = cfg.sub;
+    lensBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lens === key)));
+
+    [...stats, ...jobs].forEach((el) => {
+      const tags = (el.dataset.tags || '').split(' ');
+      el.classList.remove('lens-match', 'lens-dim');
+      if (key !== 'all') el.classList.add(tags.includes(key) ? 'lens-match' : 'lens-dim');
+    });
+
+    if (key === 'snowflake') renderArch('snowflake');
+    if (key === 'ai') renderArch('ai');
+    if (key === 'devops') renderArch('mdm');
+  };
+  lensBtns.forEach((b) => b.addEventListener('click', () => setLens(b.dataset.lens)));
+
+  /* Governance Pipeline Simulator */
+  const GATES = [
+    {
+      kicker: 'GATE 01 · AI-ASSISTED AUTHORING',
+      title: 'Draft IaC faster without bypassing standards',
+      desc: 'Claude in VS Code accelerates Terraform modules, Snowflake RBAC policies, and GitHub Actions workflow authoring — always scoped inside a feature branch and pull request.',
+      checks: ['Feature branch only', 'Convention-checked HCL', 'Zero direct prod access'],
+      file: 'pr-412 / modules/snowflake-rbac/roles.tf',
+      status: '● drafted',
+      code: `# Drafted with Claude in VS Code, opened as PR #412
+resource "snowflake_account_role" "gold_reader" {
+  name    = "ROLE_GOLD_READER_PROD"
+  comment = "Read-only access to curated Gold layer"
+}
+
+resource "snowflake_grant_privileges_to_account_role" "gold_select" {
+  account_role_name = snowflake_account_role.gold_reader.name
+  privileges        = ["SELECT"]
+  on_schema_object { all { object_type_plural = "TABLES" in_schema = "GOLD.ANALYTICS" } }
+}`,
+    },
+    {
+      kicker: 'GATE 02 · EXPLICIT SAVED PLAN',
+      title: 'Generate a deterministic, reviewable Terraform plan',
+      desc: 'GitHub Actions runs terraform plan per environment and saves the exact binary plan artifact, ensuring what is reviewed is byte-for-byte what gets applied.',
+      checks: ['Remote state locked', 'Saved .tfplan artifact', 'Policy & lint passed'],
+      file: 'github-actions / terraform-plan (prod)',
+      status: '● plan saved',
+      code: `$ terraform plan -var-file=env/prod.tfvars -out=prod.tfplan
+
+Terraform will perform the following actions:
+  + snowflake_account_role.gold_reader
+  + snowflake_grant_privileges_to_account_role.gold_select
+
+Plan: 2 to add, 0 to change, 0 to destroy.
+✓ Saved artifact: prod.tfplan (sha256: 9f4c...e21a)`,
+    },
+    {
+      kicker: 'GATE 03 · HUMAN APPROVAL GATE',
+      title: 'Nothing unreviewed reaches production',
+      desc: 'An engineer inspects the resource diff, RBAC scope, and PII tag impact before approving the GitHub Environment protection gate.',
+      checks: ['Required PR reviewer', 'Environment protection rule', 'Full audit trail'],
+      file: 'github / environment-protection (PROD)',
+      status: '● approved',
+      code: `Environment: PROD (protected)
+Required reviewers: 1 of 1 approved
+  ✓ Diff verified: +2 Snowflake RBAC resources, 0 destructive changes
+  ✓ PII tags & masking policies confirmed intact on GOLD.ANALYTICS
+  ✓ Rollback runbook linked: runbooks/snowflake-rbac-rollback.md`,
+    },
+    {
+      kicker: 'GATE 04 · PLAN-GATED APPLY',
+      title: 'Promote consistently across DEV → QA → PROD',
+      desc: 'GitHub Actions applies only the approved saved plan per environment, keeping DEV, QA, and PROD aligned with zero manual console clicks.',
+      checks: ['Applies saved plan only', 'DEV → QA → PROD parity', 'Immutable run log'],
+      file: 'github-actions / terraform-apply (prod)',
+      status: '● applied',
+      code: `$ terraform apply -auto-approve prod.tfplan
+
+snowflake_account_role.gold_reader: Creation complete [id=ROLE_GOLD_READER_PROD]
+snowflake_grant_privileges_to_account_role.gold_select: Creation complete
+
+Apply complete! Resources: 2 added, 0 changed, 0 destroyed.`,
+    },
+    {
+      kicker: 'GATE 05 · CONTINUOUS DRIFT VERIFICATION',
+      title: 'Confirm live environments match declared state',
+      desc: 'A live inventory and drift-detection dashboard compares Snowflake metadata against Terraform state across DEV, QA, and PROD so unapproved changes surface immediately.',
+      checks: ['DEV / QA / PROD compared', 'Grants & policies verified', '0 unapproved drift'],
+      file: 'drift-dashboard / summary.json',
+      status: '● 0 drifted',
+      code: `$ python scripts/check_drift.py --envs dev,qa,prod
+
+ENV   MANAGED OBJECTS   NETWORK RULES   PII POLICIES   DRIFT
+DEV   verified          verified        verified       0
+QA    verified          verified        verified       0
+PROD  verified          verified        verified       0
+
+✓ All environments match Terraform state.`,
+    },
+  ];
+
+  const gateBtns = Array.from(document.querySelectorAll('.gate-btn'));
+  let simTimer = null;
+
+  const renderGate = (idx) => {
+    const g = GATES[idx];
+    gateBtns.forEach((b, i) => b.setAttribute('aria-selected', String(i === idx)));
+    document.getElementById('gateKicker').textContent = g.kicker;
+    document.getElementById('gateTitle').textContent = g.title;
+    document.getElementById('gateDesc').textContent = g.desc;
+    document.getElementById('gateFile').textContent = g.file;
+    document.getElementById('gateStatus').textContent = g.status;
+    document.getElementById('gateCode').textContent = g.code;
+    const checksEl = document.getElementById('gateChecks');
+    checksEl.textContent = '';
+    g.checks.forEach((c) => {
+      const s = document.createElement('span');
+      s.className = 'gate-check';
+      s.textContent = `✓ ${c}`;
+      checksEl.append(s);
+    });
+  };
+  gateBtns.forEach((b) => b.addEventListener('click', () => {
+    clearInterval(simTimer); simTimer = null;
+    document.getElementById('runSimLabel').textContent = 'Run Pipeline Simulation';
+    renderGate(Number(b.dataset.gate));
+  }));
+  document.getElementById('runSimBtn').addEventListener('click', () => {
+    if (simTimer) {
+      clearInterval(simTimer); simTimer = null;
+      document.getElementById('runSimLabel').textContent = 'Run Pipeline Simulation';
+      return;
+    }
+    let step = 0;
+    renderGate(0);
+    document.getElementById('runSimLabel').textContent = 'Running (1/5)…';
+    simTimer = setInterval(() => {
+      step += 1;
+      if (step >= GATES.length) {
+        clearInterval(simTimer); simTimer = null;
+        document.getElementById('runSimLabel').textContent = 'Run Pipeline Simulation';
+        showToast('Simulation complete: 0 drifted resources across DEV, QA & PROD');
+        return;
+      }
+      renderGate(step);
+      document.getElementById('runSimLabel').textContent = `Running (${step + 1}/5)…`;
+    }, 1300);
+  });
+  renderGate(0);
+
+  /* Clickable Architecture Inspector */
+  const ARCHS = {
+    snowflake: {
+      cmd: '$ terraform graph --project=momentum-snowflake',
+      nodes: [
+        { id: 'sources', zone: 'Inbound & AWS', title: 'SFTP, APIs, RDS & S3', sub: 'Secured via NLB & EAI', links: ['openflow', 'cicd'],
+          desc: 'Inbound feeds from SFTP, REST APIs, GitHub repositories, and AWS RDS (via Network Load Balancer) connect through Snowflake External Access Integrations, network rules, and AWS Secrets Manager.',
+          tags: ['AWS RDS + NLB', 'S3', 'Secrets Manager', 'External Access Integrations'] },
+        { id: 'openflow', zone: 'Snowflake Ingestion', title: 'Openflow + Medallion', sub: 'Bronze → Silver → Gold', links: ['sources', 'spcs', 'cicd'],
+          desc: 'Managed ingestion lands raw feeds into Bronze, while dbt transforms and tests curated Silver and business-ready Gold tables for engineering and data science workloads.',
+          tags: ['Snowflake Openflow', 'dbt', 'Bronze / Silver / Gold', 'Cortex AI'] },
+        { id: 'spcs', zone: 'Compute & Governance', title: 'SPCS, RBAC & PII', sub: 'Tags, policies & containers', links: ['openflow', 'cicd'],
+          desc: 'Automated DEV, QA and PROD builds on Snowpark Container Services (SPCS), fine-grained RBAC across workloads, PII tagging/masking policies, and warehouse auto-suspend rightsizing.',
+          tags: ['SPCS', 'RBAC at Scale', 'PII Tags & Policies', 'Cost Rightsizing'] },
+        { id: 'cicd', zone: 'Control Plane', title: 'GitHub Actions + Terraform', sub: 'Plan-gated + Drift check', links: ['sources', 'openflow', 'spcs'],
+          desc: 'Every AWS and Snowflake resource is managed via Terraform with saved-plan human approval gates and a live Python/JS drift-detection dashboard across DEV, QA, and PROD.',
+          tags: ['Terraform', 'GitHub Actions', 'Saved Plan Gate', 'Drift Dashboard'] },
+      ],
+    },
+    ai: {
+      cmd: '$ tree ~/ai-platform --security-boundaries',
+      nodes: [
+        { id: 'clients', zone: 'Clients', title: 'Next.js 16 & Expo App', sub: 'Web + Android + AI clients', links: ['mcp', 'claude'],
+          desc: 'Full-stack TypeScript web app (~25k lines on Next.js 16 App Router & React 19) plus Expo Android app (~7k lines), with Vercel auto-deploys and GitHub Actions signed Android builds.',
+          tags: ['Next.js 16', 'React 19', 'TypeScript', 'Expo Android'] },
+        { id: 'mcp', zone: 'Agent Interface', title: 'MCP Server (11 Tools)', sub: 'OAuth 2.1 + MFA step-up', links: ['clients', 'supabase'],
+          desc: '11 read-only MCP tools over stateless Streamable HTTP, secured with OAuth 2.1 (RFC 9728 metadata), JWT verification, MFA step-up consent, per-user rate limits, and a DB-level write guard.',
+          tags: ['MCP SDK', 'OAuth 2.1', 'RFC 9728', 'Read-Only DB Guard'] },
+        { id: 'supabase', zone: 'Data & Events', title: 'Supabase Postgres', sub: '45 tables · 76 RLS policies', links: ['mcp', 'claude'],
+          desc: 'PostgreSQL with 45 tables and 76 row-level security policies (no ORM), paired with an event queue on pg_cron, pg_net and pgmq featuring retries, idempotency keys, and verified backups.',
+          tags: ['PostgreSQL', '76 RLS Policies', 'pgmq / pg_cron', 'MFA Auth'] },
+        { id: 'claude', zone: 'AI & Integrations', title: 'Claude API & Guardrails', sub: '5 features · spend caps', links: ['clients', 'supabase'],
+          desc: 'Streaming assistant, vision/PDF extraction into strict JSON schemas, and structured outputs grounded in live RLS-secured data — protected by prompt-injection hygiene, daily budgets, and circuit breakers.',
+          tags: ['Claude API', 'Strict JSON', 'Runway & Stripe', 'Spend Circuit Breakers'] },
+      ],
+    },
+    mdm: {
+      cmd: '$ ls ~/enterprise-mdm --sla=99.999',
+      nodes: [
+        { id: 'nonprod', zone: 'Promotion Path', title: 'DEV → QA → Pilot', sub: 'Automated & repeatable', links: ['prod', 'sec'],
+          desc: 'Standardized environment promotion built for Dell, ICBC, BMO, and TD — automated with Ansible, shell, and Jython/Jacl so changes are proved at scale in Pilot before touching production.',
+          tags: ['Ansible', 'CI/CD Promotion', 'WebSphere 8', 'Oracle / DB2'] },
+        { id: 'prod', zone: 'Core Production', title: 'Active-Active PROD', sub: '99.999% SLA · 2B records', links: ['nonprod', 'dr', 'sec'],
+          desc: "High-availability IBM InfoSphere MDM architecture meeting five-nines SLAs agreed with CIOs, including Dell's 2-billion-record global migration and BMO's 24/7 enterprise MDM platform.",
+          tags: ['IBM InfoSphere MDM', '99.999% SLA', '2B Records', 'MQ & DataPower'] },
+        { id: 'dr', zone: 'Resilience', title: 'Disaster Recovery (DR)', sub: 'Replication & failover', links: ['prod'],
+          desc: 'Active-active / active-passive replication and tested failover runbooks using Q Replication, Veritas, and Tivoli System Automation to sustain round-the-clock enterprise continuity.',
+          tags: ['Q Replication', 'Failover Runbooks', '24/7 Ops', 'Splunk & Dynatrace'] },
+        { id: 'sec', zone: 'Governance', title: 'Hardened Security', sub: 'LDAP · SSO · Patching', links: ['nonprod', 'prod'],
+          desc: 'Environment-specific security lock-down standards, Active Directory LDAP integration, automated vulnerability-committee security fix packs, and production-readiness compliance sign-off.',
+          tags: ['Active Directory LDAP', 'Security Patching', 'Audit Sign-Off', 'Offshore Lead'] },
+      ],
+    },
+  };
+
+  const archTabs = Array.from(document.querySelectorAll('.tab-btn'));
+  const archNodesEl = document.getElementById('archNodes');
+
+  const selectArchNode = (archKey, nodeId) => {
+    const arch = ARCHS[archKey];
+    const node = arch.nodes.find((n) => n.id === nodeId) || arch.nodes[0];
+    archNodesEl.querySelectorAll('.arch-node').forEach((el) => {
+      const id = el.dataset.node;
+      const active = id === node.id;
+      const linked = node.links.includes(id);
+      el.classList.toggle('is-active', active);
+      el.classList.toggle('is-linked', linked);
+      el.classList.toggle('is-dim', !active && !linked);
+    });
+    document.getElementById('nodeZone').textContent = `${node.zone} · connected to ${node.links.length} component${node.links.length === 1 ? '' : 's'}`;
+    document.getElementById('nodeTitle').textContent = node.title;
+    document.getElementById('nodeDesc').textContent = node.desc;
+    const ul = document.getElementById('nodeTags');
+    ul.textContent = '';
+    node.tags.forEach((t, i) => {
+      const li = document.createElement('li');
+      if (i === 0) li.className = 'hot';
+      li.textContent = t;
+      ul.append(li);
+    });
+  };
+
+  const renderArch = (key) => {
+    const arch = ARCHS[key];
+    document.getElementById('archCmd').textContent = arch.cmd;
+    archTabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.arch === key)));
+    archNodesEl.textContent = '';
+    arch.nodes.forEach((n, idx) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'arch-node';
+      btn.dataset.node = n.id;
+      btn.innerHTML = `<div class="node-k">0${idx + 1} · ${n.zone}</div><h3>${n.title}</h3><p>${n.sub}</p>`;
+      btn.addEventListener('click', () => selectArchNode(key, n.id));
+      archNodesEl.append(btn);
+    });
+    selectArchNode(key, arch.nodes[0].id);
+  };
+  archTabs.forEach((t) => t.addEventListener('click', () => renderArch(t.dataset.arch)));
+  renderArch('snowflake');
+
+  /* Expandable Experience Deep-Dives */
+  const expandBtns = Array.from(document.querySelectorAll('.job .expand-btn'));
+  expandBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const deep = btn.closest('.job').querySelector('.job-deep');
+      const open = deep.hidden;
+      deep.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? 'Hide deep-dive ▴' : 'Technical deep-dive ▾';
+    });
+  });
+
+  let allJobsOpen = false;
+  document.getElementById('toggleAllJobs').addEventListener('click', (e) => {
+    allJobsOpen = !allJobsOpen;
+    e.currentTarget.textContent = allJobsOpen ? 'Collapse all deep-dives' : 'Expand all deep-dives';
+    expandBtns.forEach((btn) => {
+      const deep = btn.closest('.job').querySelector('.job-deep');
+      deep.hidden = !allJobsOpen;
+      btn.setAttribute('aria-expanded', String(allJobsOpen));
+      btn.textContent = allJobsOpen ? 'Hide deep-dive ▴' : 'Technical deep-dive ▾';
+    });
+  });
+
+  /* Searchable Toolkit */
+  const TOOLKIT = [
+    { cat: 'AI & Agents', hot: ['Claude API', 'MCP'], items: ['Claude API', 'MCP', 'OAuth 2.1', 'Snowflake Cortex AI', 'RAG', 'Prompt design', 'Structured outputs'] },
+    { cat: 'Cloud & Data', hot: ['Snowflake', 'AWS'], items: ['Snowflake', 'SPCS', 'Openflow', 'AWS', 'EC2 / S3 / RDS', 'Secrets Manager', 'dbt', 'Supabase'] },
+    { cat: 'IaC & CI/CD', hot: ['Terraform', 'GitHub Actions'], items: ['Terraform', 'GitHub Actions', 'Plan-gated deploys', 'Drift detection', 'Ansible', 'Puppet'] },
+    { cat: 'Languages & Apps', hot: ['Python', 'TypeScript'], items: ['Python', 'TypeScript', 'Next.js 16', 'React 19', 'Shell', 'SQL', 'Java', 'Jython / Jacl'] },
+    { cat: 'Enterprise Platforms', hot: ['IBM InfoSphere MDM'], items: ['IBM InfoSphere MDM', 'WebSphere', 'MQ', 'DataPower', 'DB2', 'Oracle', 'RHEL / AIX', 'Splunk', 'Dynatrace'] },
+  ];
+  const toolkitGroups = document.getElementById('toolkitGroups');
+  const renderToolkit = (query = '') => {
+    const q = query.trim().toLowerCase();
+    toolkitGroups.textContent = '';
+    let count = 0;
+    TOOLKIT.forEach((g) => {
+      const list = q ? g.items.filter((x) => x.toLowerCase().includes(q) || g.cat.toLowerCase().includes(q)) : g.items;
+      if (!list.length) return;
+      count += 1;
+      const box = document.createElement('div');
+      box.className = 'kit-group';
+      const h = document.createElement('h3');
+      h.textContent = g.cat;
+      const ul = document.createElement('ul');
+      ul.className = 'tags';
+      list.forEach((item) => {
+        const li = document.createElement('li');
+        if (g.hot.includes(item) || (q && item.toLowerCase().includes(q))) li.className = 'hot';
+        li.textContent = item;
+        ul.append(li);
+      });
+      box.append(h, ul);
+      toolkitGroups.append(box);
+    });
+    if (!count) {
+      const empty = document.createElement('div');
+      empty.className = 'kit-group';
+      empty.style.gridColumn = '1 / -1';
+      empty.textContent = `No matches for "${query}". Try Terraform, Snowflake, MCP, Ansible, or MDM.`;
+      toolkitGroups.append(empty);
+    }
+  };
+  document.getElementById('skillSearch').addEventListener('input', (e) => renderToolkit(e.target.value));
+  renderToolkit();
+
+  /* Inline Mustang Plan */
+  const toggleMustang = document.getElementById('toggleMustang');
+  const mustangPlan = document.getElementById('mustangPlan');
+  toggleMustang.addEventListener('click', () => {
+    const open = mustangPlan.hidden;
+    mustangPlan.hidden = !open;
+    toggleMustang.setAttribute('aria-expanded', String(open));
+    toggleMustang.textContent = open ? 'Hide terraform plan ▴' : 'Inspect terraform plan (7 to change) ▾';
+  });
+
+  /* Ask about Ganesh Guide (live Cloudflare Worker + local resume fallback) */
+  const PRESET_ANSWERS = {
+    hire: 'Three reasons: (1) 20 years on five-nines enterprise platforms for BMO, TD, Scotiabank, ICBC and Dell; (2) Everything as code with Terraform, GitHub Actions, plan-gated approvals and drift detection; (3) AI-native builder shipping production features on Claude and MCP.',
+    ai: 'He designed and runs a private, pre-launch full-stack AI platform (Next.js 16 + Expo Android + Supabase Postgres with 76 RLS policies): 5 Claude API features, an 11-tool read-only MCP server behind OAuth 2.1 + MFA step-up, prompt-injection hygiene, and spend circuit breakers.',
+    now: "He's a Senior DevOps Lead with Brainridge Consulting, building Momentum Financial's new enterprise Snowflake platform on AWS: Terraform across DEV/QA/PROD, SPCS, plan-gated GitHub Actions, RBAC, PII governance, Openflow, dbt, and a live drift-detection dashboard.",
+    big: "Dell's global MDM: he owned the infrastructure for a 2-billion-record migration to a five-nines (99.999%) SLA, regarded as the world's largest MDM implementation at the time.",
+    edu: 'B.Eng in Computer Systems Design Engineering from Carleton University (Ottawa, 2004). Certified Azure Solutions Architect Expert, AWS Certified Cloud Practitioner (2022), and IBM Champion (2022).',
+    reach: 'WhatsApp: +1 (647) 273-3595 · Email: gsubrama94@outlook.com · LinkedIn: linkedin.com/in/ganesh-s-aa0b27b. Based in Toronto, Ontario.',
+  };
+
+  const thread = document.getElementById('agentThread');
+  const askBtns = Array.from(document.querySelectorAll('.ask'));
+  const agentEl = document.getElementById('agent');
+  const apiUrl = (agentEl.dataset.api || '').trim().replace(/\/+$/, '');
+  const history = [];
+
+  const addBubble = (role, text) => {
+    const div = document.createElement('div');
+    div.className = `msg ${role}`;
+    div.textContent = text;
+    thread.append(div);
+    thread.scrollTop = thread.scrollHeight;
+    return div;
+  };
+
+  const localFallback = (q) => {
+    const low = q.toLowerCase();
+    if (low.includes('mcp') || low.includes('claude') || low.includes('ai') || low.includes('oauth') || low.includes('rls')) return PRESET_ANSWERS.ai;
+    if (low.includes('snow') || low.includes('spcs') || low.includes('drift') || low.includes('momentum') || low.includes('now')) return PRESET_ANSWERS.now;
+    if (low.includes('dell') || low.includes('icbc') || low.includes('2b') || low.includes('billion')) return PRESET_ANSWERS.big;
+    if (low.includes('bmo')) return 'At BMO (2016–2026), Ganesh was MDM Architect for nearly a decade: led the IBM MDM V11.6 migration, automated builds & vulnerability patching with Ansible and CI/CD, and owned 24/7 production with offshore teams.';
+    if (low.includes('edu') || low.includes('cert') || low.includes('carleton') || low.includes('azure')) return PRESET_ANSWERS.edu;
+    if (low.includes('mustang') || low.includes('car') || low.includes('bbq') || low.includes('family')) return 'Family comes first (wife and 3 kids), plus volleyball, baseball, basketball, fishing, BBQ, and a red 1988 Ford Mustang GT convertible (5.0 HO V8, 5-speed) project.';
+    if (low.includes('email') || low.includes('phone') || low.includes('reach') || low.includes('contact')) return PRESET_ANSWERS.reach;
+    return PRESET_ANSWERS.hire;
+  };
+
+  askBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      askBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      const q = btn.textContent.trim();
+      const a = PRESET_ANSWERS[btn.dataset.q];
+      addBubble('user', q);
+      addBubble('bot', a);
+      history.push({ role: 'user', content: q }, { role: 'assistant', content: a });
+    });
+  });
+
+  document.getElementById('agentReset').addEventListener('click', () => {
+    thread.textContent = '';
+    history.length = 0;
+    addBubble('bot', 'Ask anything about Ganesh’s DevOps, Snowflake, MDM, or AI/MCP work — or click a prompt below.');
+  });
+
+  document.getElementById('agentForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const input = document.getElementById('agentInput');
+    const q = input.value.trim();
+    if (!q) return;
+    input.value = '';
+    askBtns.forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    addBubble('user', q);
+    history.push({ role: 'user', content: q });
+    const botBubble = addBubble('bot', 'Thinking…');
+
+    try {
+      if (!apiUrl || location.hostname === '127.0.0.1' || location.hostname === 'localhost') throw new Error('local');
+      const res = await fetch(`${apiUrl}/chat`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ messages: history.slice(-10) }),
+      });
+      if (!res.ok || !res.body) throw new Error('worker');
+      const reader = res.body.getReader();
+      const dec = new TextDecoder();
+      let buf = '', text = '';
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buf += dec.decode(value, { stream: true });
+        let nl;
+        while ((nl = buf.indexOf('\n')) >= 0) {
+          const line = buf.slice(0, nl).trim();
+          buf = buf.slice(nl + 1);
+          if (!line) continue;
+          try {
+            const ev = JSON.parse(line);
+            if (ev.type === 'text' && ev.text) { text += ev.text; botBubble.textContent = text; thread.scrollTop = thread.scrollHeight; }
+          } catch {}
+        }
+      }
+      if (!text.trim()) throw new Error('empty');
+      history.push({ role: 'assistant', content: text });
+    } catch {
+      const fb = localFallback(q);
+      botBubble.textContent = fb;
+      history.push({ role: 'assistant', content: fb });
+    }
+  });
+
+  /* Command Palette */
+  const COMMANDS = [
+    { label: 'Switch Lens → DevOps & IaC Lead', hint: 'Lens', run: () => { setLens('devops'); window.scrollTo({ top: 0, behavior: 'smooth' }); } },
+    { label: 'Switch Lens → Snowflake & AWS', hint: 'Lens', run: () => { setLens('snowflake'); window.scrollTo({ top: 0, behavior: 'smooth' }); } },
+    { label: 'Switch Lens → Production AI & MCP', hint: 'Lens', run: () => { setLens('ai'); window.scrollTo({ top: 0, behavior: 'smooth' }); } },
+    { label: 'Run Governance Pipeline Simulation', hint: 'Action', run: () => { document.getElementById('approach').scrollIntoView(); document.getElementById('runSimBtn').click(); } },
+    { label: 'Inspect Snowflake / AWS Architecture', hint: 'Diagram', run: () => { renderArch('snowflake'); document.getElementById('architectures').scrollIntoView(); } },
+    { label: 'Inspect Private AI + MCP Architecture', hint: 'Diagram', run: () => { renderArch('ai'); document.getElementById('architectures').scrollIntoView(); } },
+    { label: 'Inspect 5-Nines MDM Architecture', hint: 'Diagram', run: () => { renderArch('mdm'); document.getElementById('architectures').scrollIntoView(); } },
+    { label: 'Jump to Experience & Deep-Dives', hint: 'Section', run: () => document.getElementById('experience').scrollIntoView() },
+    { label: 'Filter Technical Toolkit', hint: 'Search', run: () => { document.getElementById('toolkit').scrollIntoView(); document.getElementById('skillSearch').focus(); } },
+    { label: 'Inspect 1988 Mustang Terraform Plan', hint: 'Garage', run: () => { if (mustangPlan.hidden) toggleMustang.click(); document.getElementById('life').scrollIntoView(); } },
+    { label: 'Copy Email (gsubrama94@outlook.com)', hint: 'Contact', run: () => copyEmail(document.getElementById('copyEmailHeroText'), 'Copy Email') },
+  ];
+
+  const cmdBackdrop = document.getElementById('cmdBackdrop');
+  const cmdInput = document.getElementById('cmdInput');
+  const cmdList = document.getElementById('cmdList');
+
+  const renderCmds = (q = '') => {
+    const low = q.trim().toLowerCase();
+    cmdList.textContent = '';
+    COMMANDS.filter((c) => !low || c.label.toLowerCase().includes(low) || c.hint.toLowerCase().includes(low))
+      .forEach((c) => {
+        const li = document.createElement('li');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cmd-item';
+        btn.innerHTML = `<span>${c.label}</span><span class="cmd-hint">${c.hint}</span>`;
+        btn.addEventListener('click', () => { closeCmd(); c.run(); });
+        li.append(btn);
+        cmdList.append(li);
+      });
+  };
+  const openCmd = () => { cmdBackdrop.hidden = false; cmdInput.value = ''; renderCmds(); setTimeout(() => cmdInput.focus(), 15); };
+  const closeCmd = () => { cmdBackdrop.hidden = true; };
+
+  document.getElementById('openCmdBtn').addEventListener('click', openCmd);
+  document.getElementById('closeCmdBtn').addEventListener('click', closeCmd);
+  cmdBackdrop.addEventListener('click', (e) => { if (e.target === cmdBackdrop) closeCmd(); });
+  cmdInput.addEventListener('input', (e) => renderCmds(e.target.value));
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      if (cmdBackdrop.hidden) openCmd(); else closeCmd();
+    } else if (e.key === 'Escape') {
+      if (!cmdBackdrop.hidden) closeCmd();
+      if (!mobileDrawer.hidden) setDrawer(false);
+    }
+  });
+})();
+</script>
 </body>
 </html>
