@@ -334,16 +334,41 @@
     }
     .agent-note { margin-top: 10px; font-size: 12px; color: var(--muted); }
 
-    /* Clients */
+    /* Clients (Categorized by Sector) */
     .clients {
-      display: flex; flex-direction: column; gap: 16px;
-      padding-block: 28px; border-block: 1px solid var(--line);
+      display: flex; flex-direction: column; gap: 18px;
+      padding-block: 30px; border-block: 1px solid var(--line);
+    }
+    .clients-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
     }
     .clients-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-    .clients-list { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; list-style: none; margin: 0; padding: 0; }
+    .clients-meta { font-family: var(--font-mono); font-size: 11.5px; color: var(--accent); opacity: 0.9; }
+    .sector-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+    }
+    .sector-card {
+      padding: 16px 18px; border-radius: var(--r-md);
+      background: rgba(12, 21, 38, 0.72); border: 1px solid var(--line);
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .sector-card.sector-wide { grid-column: 1 / -1; }
+    .sector-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .sector-title {
+      font-family: var(--font-mono); font-size: 11.5px; font-weight: 600;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-2);
+    }
+    .sector-count {
+      font-family: var(--font-mono); font-size: 11px; color: var(--muted);
+      padding: 2px 7px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line);
+    }
+    .clients-list { display: flex; flex-wrap: wrap; align-items: center; gap: 9px 10px; list-style: none; margin: 0; padding: 0; }
     .client-logo {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      height: 46px; padding: 7px 14px; border-radius: 11px;
+      height: 44px; padding: 6px 13px; border-radius: 10px;
       background: rgba(248, 250, 252, 0.96);
       border: 1px solid rgba(255, 255, 255, 0.22);
       box-shadow: 0 6px 18px -10px rgba(0, 0, 0, 0.75);
@@ -353,22 +378,22 @@
       transform: translateY(-2px);
       box-shadow: 0 10px 24px -10px rgba(227, 184, 96, 0.45);
     }
-    .client-logo img { width: auto; height: 28px; max-width: 148px; object-fit: contain; display: block; }
-    .client-logo.logo-bmo img { height: 26px; }
-    .client-logo.logo-td img { height: 30px; }
-    .client-logo.logo-scotia img { height: 18px; max-width: 148px; }
-    .client-logo.logo-icbc img { height: 30px; }
-    .client-logo.logo-dell img { height: 32px; }
-    .client-logo.logo-ibm img { height: 24px; }
-    .client-logo.logo-toyota img { height: 31px; }
-    .client-logo.logo-momentum img { height: 26px; max-width: 156px; }
-    .client-logo.logo-moneymart img { height: 36px; }
-    .client-logo.logo-proquest img { height: 28px; }
-    .client-logo.logo-deluxe img { height: 21px; }
-    .client-logo.logo-cbsa img { height: 32px; }
+    .client-logo img { width: auto; height: 26px; max-width: 146px; object-fit: contain; display: block; }
+    .client-logo.logo-bmo img { height: 25px; }
+    .client-logo.logo-td img { height: 29px; }
+    .client-logo.logo-scotia img { height: 17px; max-width: 144px; }
+    .client-logo.logo-icbc img { height: 29px; }
+    .client-logo.logo-dell img { height: 30px; }
+    .client-logo.logo-ibm img { height: 23px; }
+    .client-logo.logo-toyota img { height: 30px; }
+    .client-logo.logo-momentum img { height: 25px; max-width: 152px; }
+    .client-logo.logo-moneymart img { height: 34px; }
+    .client-logo.logo-proquest img { height: 26px; }
+    .client-logo.logo-deluxe img { height: 20px; }
+    .client-logo.logo-cbsa img { height: 30px; }
     .client-logo.logo-cbsa span { font-family: var(--font-head); font-size: 14px; font-weight: 700; color: #0b2447; letter-spacing: 0.02em; }
-    .client-logo.logo-nbad img { height: 30px; border-radius: 5px; }
-    .client-logo.logo-text { font-family: var(--font-head); font-size: 14px; font-weight: 700; color: #132238; letter-spacing: -0.01em; padding-inline: 16px; }
+    .client-logo.logo-nbad img { height: 28px; border-radius: 5px; }
+    .client-logo.logo-text { font-family: var(--font-head); font-size: 13.5px; font-weight: 700; color: #132238; letter-spacing: -0.01em; padding-inline: 14px; }
 
     /* Sections */
     .sec { padding-block: clamp(68px, 8vw, 108px) 0; }
@@ -670,6 +695,8 @@
     @media (max-width: 840px) {
       .nav-links { display: none; }
       .menu-btn { display: grid; }
+      .sector-grid { grid-template-columns: 1fr; }
+      .sector-card.sector-wide { grid-column: auto; }
       .kit-groups, .early-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
@@ -860,25 +887,64 @@
       </aside>
     </section>
 
-    <!-- CLIENTS -->
+    <!-- CLIENTS (CATEGORIZED BY SECTOR) -->
     <section class="clients wrap" aria-labelledby="clients-label">
-      <p class="clients-label" id="clients-label">Critical platforms delivered for</p>
-      <ul class="clients-list">
-        <li class="client-logo logo-momentum" title="Momentum Financial Services Group"><img src="assets/img/logos/momentum.svg" alt="Momentum Financial Services Group" loading="eager"></li>
-        <li class="client-logo logo-moneymart" title="Money Mart"><img src="assets/img/logos/moneymart.svg" alt="Money Mart" loading="eager"></li>
-        <li class="client-logo logo-bmo" title="BMO (Bank of Montreal)"><img src="assets/img/logos/bmo.svg" alt="BMO" loading="eager"></li>
-        <li class="client-logo logo-td" title="TD (Toronto-Dominion Bank)"><img src="assets/img/logos/td.svg" alt="TD" loading="eager"></li>
-        <li class="client-logo logo-scotia" title="Scotiabank"><img src="assets/img/logos/scotiabank.svg" alt="Scotiabank" loading="eager"></li>
-        <li class="client-logo logo-icbc" title="ICBC (Insurance Corporation of British Columbia)"><img src="assets/img/logos/icbc.svg" alt="ICBC" loading="eager"></li>
-        <li class="client-logo logo-dell" title="Dell"><img src="assets/img/logos/dell.svg" alt="Dell" loading="eager"></li>
-        <li class="client-logo logo-ibm" title="IBM"><img src="assets/img/logos/ibm.svg" alt="IBM" loading="eager"></li>
-        <li class="client-logo logo-toyota" title="Toyota Canada"><img src="assets/img/logos/toyota.svg" alt="Toyota Canada" loading="eager"></li>
-        <li class="client-logo logo-proquest" title="ProQuest"><img src="assets/img/logos/proquest.png" alt="ProQuest" loading="eager"></li>
-        <li class="client-logo logo-cbsa" title="CBSA (Canada Border Services Agency)"><img src="assets/img/logos/cbsa.svg" alt="Canada Border Services Agency"><span>CBSA</span></li>
-        <li class="client-logo logo-deluxe" title="Deluxe Corporation"><img src="assets/img/logos/deluxe.svg" alt="Deluxe" loading="eager"></li>
-        <li class="client-logo logo-nbad" title="National Bank of Abu Dhabi (NBAD)"><img src="assets/img/logos/nbad.jpg" alt="National Bank of Abu Dhabi" loading="eager"></li>
-        <li class="client-logo logo-text" title="Farmers Market"><span>Farmers Market</span></li>
-      </ul>
+      <div class="clients-head">
+        <p class="clients-label" id="clients-label">Critical platforms delivered across sectors</p>
+        <span class="clients-meta">14 organizations · 4 sectors</span>
+      </div>
+
+      <div class="sector-grid">
+        <div class="sector-card sector-wide">
+          <div class="sector-head">
+            <span class="sector-title">Banking &amp; Financial Services</span>
+            <span class="sector-count">6</span>
+          </div>
+          <ul class="clients-list">
+            <li class="client-logo logo-momentum" title="Momentum Financial Services Group"><img src="assets/img/logos/momentum.svg" alt="Momentum Financial Services Group" loading="eager"></li>
+            <li class="client-logo logo-moneymart" title="Money Mart"><img src="assets/img/logos/moneymart.svg" alt="Money Mart" loading="eager"></li>
+            <li class="client-logo logo-bmo" title="BMO (Bank of Montreal)"><img src="assets/img/logos/bmo.svg" alt="BMO" loading="eager"></li>
+            <li class="client-logo logo-td" title="TD (Toronto-Dominion Bank)"><img src="assets/img/logos/td.svg" alt="TD" loading="eager"></li>
+            <li class="client-logo logo-scotia" title="Scotiabank"><img src="assets/img/logos/scotiabank.svg" alt="Scotiabank" loading="eager"></li>
+            <li class="client-logo logo-nbad" title="National Bank of Abu Dhabi (NBAD)"><img src="assets/img/logos/nbad.jpg" alt="National Bank of Abu Dhabi" loading="eager"></li>
+          </ul>
+        </div>
+
+        <div class="sector-card">
+          <div class="sector-head">
+            <span class="sector-title">Government &amp; Public Sector</span>
+            <span class="sector-count">2</span>
+          </div>
+          <ul class="clients-list">
+            <li class="client-logo logo-cbsa" title="CBSA (Canada Border Services Agency)"><img src="assets/img/logos/cbsa.svg" alt="Canada Border Services Agency"><span>CBSA</span></li>
+            <li class="client-logo logo-icbc" title="ICBC (Insurance Corporation of British Columbia)"><img src="assets/img/logos/icbc.svg" alt="ICBC" loading="eager"></li>
+          </ul>
+        </div>
+
+        <div class="sector-card">
+          <div class="sector-head">
+            <span class="sector-title">Technology &amp; Information</span>
+            <span class="sector-count">3</span>
+          </div>
+          <ul class="clients-list">
+            <li class="client-logo logo-dell" title="Dell"><img src="assets/img/logos/dell.svg" alt="Dell" loading="eager"></li>
+            <li class="client-logo logo-ibm" title="IBM"><img src="assets/img/logos/ibm.svg" alt="IBM" loading="eager"></li>
+            <li class="client-logo logo-proquest" title="ProQuest"><img src="assets/img/logos/proquest.png" alt="ProQuest" loading="eager"></li>
+          </ul>
+        </div>
+
+        <div class="sector-card">
+          <div class="sector-head">
+            <span class="sector-title">Automotive, Retail &amp; Business</span>
+            <span class="sector-count">3</span>
+          </div>
+          <ul class="clients-list">
+            <li class="client-logo logo-toyota" title="Toyota Canada"><img src="assets/img/logos/toyota.svg" alt="Toyota Canada" loading="eager"></li>
+            <li class="client-logo logo-deluxe" title="Deluxe Corporation"><img src="assets/img/logos/deluxe.svg" alt="Deluxe" loading="eager"></li>
+            <li class="client-logo logo-text" title="Farmers Market"><span>Farmers Market</span></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- IMPACT -->
