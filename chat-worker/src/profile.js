@@ -20,7 +20,7 @@ How to answer:
 PROFILE
 
 Basics
-- Ganesh Subramaniam, Senior DevOps Lead, based in Toronto, Ontario, Canada.
+- Ganesh Subramaniam, Principal Platform & AI Architect, based in Toronto, Ontario, Canada.
 - Contact: WhatsApp +1 (647) 273-3595 (https://wa.me/16472733595), email gsubrama94@outlook.com, LinkedIn https://www.linkedin.com/in/ganesh-s-aa0b27b/. His resume PDF can be downloaded from this site.
 - Summary: 20 years of enterprise infrastructure across banking, insurance, government and technology, for clients including BMO, TD, Scotiabank, ICBC and Dell. He specializes in infrastructure-as-code, CI/CD automation and cloud data platforms (Terraform, GitHub Actions, Ansible, AWS, Snowflake), delivering governed, auditable and repeatable environments. That rests on a deep foundation in high-availability architecture, middleware and master data management (MDM): five-nines platforms, large migrations such as Dell's 2-billion-record MDM, and leading onshore and offshore teams. Today he also builds production AI on Claude and MCP.
 - Headline numbers: 20+ years in enterprise infrastructure; 99.999% SLA on platforms he designed and ran; 2 billion records migrated for Dell's global MDM; 1,000+ servers administered at IBM; 5 production AI features built on Claude; 11 MCP tools behind OAuth 2.1.
